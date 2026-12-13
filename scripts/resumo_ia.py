@@ -49,7 +49,10 @@ def pedir(texto: str, token: str) -> dict:
                 r = requests.post(
                     URL,
                     headers={"Authorization": f"Bearer {token}",
+                             "Accept": "application/vnd.github+json",
+                             "X-GitHub-Api-Version": "2022-11-28",
                              "Content-Type": "application/json"},
+                    allow_redirects=False,
                     json={"model": modelo, "temperature": 0.2,
                           "response_format": {"type": "json_object"},
                           "messages": [{"role": "system", "content": INSTRUCOES},
@@ -67,7 +70,8 @@ def pedir(texto: str, token: str) -> dict:
                 try:
                     conteudo = r.json()["choices"][0]["message"]["content"] or ""
                 except Exception:
-                    raise RuntimeError(f"HTTP {r.status_code} {r.headers.get('content-type')}: {r.text[:300]!r}")
+                    raise RuntimeError(f"HTTP {r.status_code} {r.headers.get('content-type')} "
+                                       f"location={r.headers.get('location')} hist={[h.status_code for h in r.history]}: {r.text[:300]!r}")
                 if "{" not in conteudo:
                     raise RuntimeError(f"resposta sem JSON: {conteudo[:300]!r}")
                 inicio, fim = conteudo.find("{"), conteudo.rfind("}")
