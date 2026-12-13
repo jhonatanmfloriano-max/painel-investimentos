@@ -64,7 +64,12 @@ def pedir(texto: str, token: str) -> dict:
                     continue
                 if r.status_code >= 400:
                     raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
-                conteudo = r.json()["choices"][0]["message"]["content"] or ""
+                try:
+                    conteudo = r.json()["choices"][0]["message"]["content"] or ""
+                except Exception:
+                    raise RuntimeError(f"HTTP {r.status_code} {r.headers.get('content-type')}: {r.text[:300]!r}")
+                if "{" not in conteudo:
+                    raise RuntimeError(f"resposta sem JSON: {conteudo[:300]!r}")
                 inicio, fim = conteudo.find("{"), conteudo.rfind("}")
                 return json.loads(conteudo[inicio:fim + 1])
             except Exception as e:  # tenta de novo e depois o próximo modelo

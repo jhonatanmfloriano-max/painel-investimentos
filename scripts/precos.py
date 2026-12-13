@@ -61,6 +61,11 @@ def main():
     if "IBOV" not in set(base["ticker"]):
         raise RuntimeError("Ibovespa não veio do Yahoo; mantendo a base anterior")
     base.to_parquet(DADOS / "precos.parquet", index=False)
+    # último fechamento (sem ajuste) de cada ação, para avaliar a carteira no painel
+    ult = base.dropna(subset=["fechamento"]).sort_values("data").groupby("ticker").tail(1)
+    ult = ult.assign(fechamento=ult["fechamento"].round(4))
+    ult[["ticker", "data", "fechamento"]].sort_values("ticker").to_csv(
+        DADOS / "precos_ultimos.csv", index=False, date_format="%Y-%m-%d")
 
     sem = sorted({"IBOV" if t == IBOV else t for t in tickers} - set(base["ticker"]))
     print(f"{base['ticker'].nunique()} tickers, {len(base)} linhas, até {base['data'].max().date()}")
