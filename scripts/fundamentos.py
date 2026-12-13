@@ -131,7 +131,7 @@ def acoes_por_unit(texto) -> float | None:
     """Lê a composição da unit no FCA, como "1 ON + 4 PN", e devolve o total de ações por unit."""
     if not isinstance(texto, str):
         return None
-    n = [int(x) for x in re.findall(r"(\d+)\s*(?:a[çc][õo]es\s*)?(?:ON|PN|ordin|prefer)", texto, flags=re.I)]
+    n = [int(x) for x in re.findall(r"(\d+)\s*(?:a[çc](?:[õo]es|[ãa]o)\s*)?(?:ON|PN|ordin|prefer|[A-Z]{4}\d)", texto, flags=re.I)]
     return float(sum(n)) if n else None
 
 
