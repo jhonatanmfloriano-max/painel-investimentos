@@ -1,9 +1,4 @@
 ticker,tipo,segmento_b3,cd_cvm,cnpj,nome,setor
-000000,Units,Nível 2 de Governança Corporativa,22616,30306294000145,BANCO UBS PACTUAL S/A,Bancos
-022055,Ações Ordinárias,Novo Mercado,22055,61189288000189,MARISA LOJAS SA,Comércio (Atacado e Varejo)
-023175,Ações Ordinárias,Básico,23175,08159965000133,COMPANHIA DE AGUAS DO BRASIL - CAB AMBIENTAL,"Saneamento, Serv. Água e Gás"
-25585,Ações Ordinárias,Nível 2 de Governança Corporativa,25585,08902291000115,CSN MINERAÇÃO S.A,Extração Mineral
-713854,Ações Ordinárias,Nível 1 de Governança Corporativa,13854,93828986000173,CIA MARCOPOLO,Emp. Adm. Part. - Sem Setor Principal
 AALR3,Ações Ordinárias,Novo Mercado,24058,42771949000135,ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.,Serviços Médicos
 ABCB4,Ações Preferenciais,Nível 2 de Governança Corporativa,20958,28195667000106,BANCO ABC BRASIL S/A,Bancos
 ABEV3,Ações Ordinárias,Básico,23264,07526557000100,AMBEV S.A,Bebidas e Fumo
