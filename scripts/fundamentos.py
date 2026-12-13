@@ -127,6 +127,14 @@ def trimestralizar(fl: pd.DataFrame) -> pd.DataFrame:
     return fl.pivot_table(index=["cd_cvm", "fim"], columns="item", values="tri", aggfunc="first")
 
 
+def acoes_por_unit(texto) -> float | None:
+    """Lê a composição da unit no FCA, como "1 ON + 4 PN", e devolve o total de ações por unit."""
+    if not isinstance(texto, str):
+        return None
+    n = [int(x) for x in re.findall(r"(\d+)\s*(?:a[çc][õo]es\s*)?(?:ON|PN|ordin|prefer)", texto, flags=re.I)]
+    return float(sum(n)) if n else None
+
+
 def precos_atuais() -> tuple[pd.DataFrame, pd.Timestamp]:
     p = pd.read_parquet(DADOS / "precos.parquet")
     ult = p.sort_values("data").groupby("ticker").tail(1).set_index("ticker")
@@ -149,7 +157,9 @@ def main():
     for c in ["lucro_controladora", "capex", "dividendos_pagos", "da", "divida_bruta", "aplicacoes", "pl_minoritarios"]:
         if c not in base:
             base[c] = np.nan
-    base["lucro_controladora"] = base["lucro_controladora"].fillna(base["lucro"])
+    # Algumas empresas informam zero na linha "atribuído aos controladores": usa o lucro total
+    sem_attr = base["lucro_controladora"].isna() | ((base["lucro_controladora"] == 0) & (base["lucro"] != 0))
+    base.loc[sem_attr, "lucro_controladora"] = base.loc[sem_attr, "lucro"]
     base["pl_controladora"] = base["pl"] - base["pl_minoritarios"].fillna(0)
     base["ebitda"] = base["ebit"] - base["da"].fillna(0)  # D&A vem negativo na DVA
     base.to_parquet(DADOS / "fundamentos_trimestral.parquet", index=False)
@@ -203,6 +213,12 @@ def main():
         p_on, p_pn = (p_on if pd.notna(p_on) else p_pn), (p_pn if pd.notna(p_pn) else p_on)
         c = cap.loc[str(cnpj).zfill(14)] if str(cnpj).zfill(14) in cap.index else None
         mc = (c["on"] * p_on + c["pn"] * p_pn) if c is not None and pd.notna(p_on) else np.nan  # escala ainda indefinida
+        units = g[g["ticker"].str.endswith("11") & g["fechamento"].notna()]
+        if pd.isna(mc) and c is not None and len(units):
+            # Só a unit é negociada: preço por ação = preço da unit ÷ ações por unit
+            por_unit = acoes_por_unit(units["composicao_unit"].iloc[0] if "composicao_unit" in units else None)
+            if por_unit:
+                mc = (c["on"] + c["pn"]) * units["fechamento"].iloc[0] / por_unit
         linhas.append({"cd_cvm": cd, "ticker": principal["ticker"],
                        "tickers": " ".join(g["ticker"]), "nome": principal["nome"], "setor": principal["setor"],
                        "valor_mercado": mc if mc and mc > 0 else np.nan,
@@ -212,6 +228,9 @@ def main():
     pvp_unid = f["valor_mercado"] / f["pl_controladora"].where(f["pl_controladora"] > 0)
     plaus = lambda x: x.between(0.05, 100)
     escala = np.where(plaus(pvp_unid * 1000), 1000, np.where(plaus(pvp_unid), 1, np.nan))
+    # Patrimônio negativo: quantidades abaixo de 10 milhões costumam estar em milhares
+    escala = np.where(np.isnan(escala) & f["valor_mercado"].notna(),
+                      np.where(f["acoes_circulacao"] < 1e7, 1000, 1), escala)
     f["valor_mercado"] = f["valor_mercado"] * escala
     f["acoes_circulacao"] = f["acoes_circulacao"] * escala
     f["financeira"] = f["setor"].fillna("").str.contains(FINANCEIRAS, regex=True)

@@ -53,6 +53,7 @@ def main():
         "cnpj": uni["CNPJ"],
         "nome": uni["DENOM_COMERC"].fillna(uni["DENOM_SOCIAL"]),
         "setor": uni["SETOR_ATIV"],
+        "composicao_unit": uni.get("Composicao_BDR_Unit"),
     })
     uni = uni[uni["ticker"].str.fullmatch(r"[A-Z][A-Z0-9]{3}\d{1,2}")]
     uni = uni.drop_duplicates("ticker").sort_values("ticker")
