@@ -23,6 +23,9 @@ jobs:
         run: python scripts/universo.py
       - name: CDI (Banco Central)
         run: python scripts/cdi.py
+      - name: Selic e TR (Banco Central)
+        run: python scripts/taxas.py
+        continue-on-error: true
       - name: Preços e Ibovespa (Yahoo)
         run: python scripts/precos.py
       - name: Métricas do MBA

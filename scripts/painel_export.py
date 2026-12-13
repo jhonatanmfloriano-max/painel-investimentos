@@ -10,6 +10,7 @@ Saída em data/painel/:
   resumos.csv      resumo das notícias por IA (se existir)
   cdi.csv          índice do CDI desde 2000 (para a carteira)
   precos_ult.csv   último fechamento de cada ação (para a carteira)
+  taxas.csv        Selic meta e TR (regra da poupança)
 
 Uma rotina semanal do Claude copia esses arquivos para dentro do painel.
 """
@@ -81,6 +82,8 @@ def main():
         shutil.copy(DADOS / "resumos.csv", SAIDA / "resumos.csv")
     shutil.copy(DADOS / "cdi.csv", SAIDA / "cdi.csv")
     shutil.copy(DADOS / "precos_ultimos.csv", SAIDA / "precos_ult.csv")
+    if (DADOS / "taxas.csv").exists():
+        shutil.copy(DADOS / "taxas.csv", SAIDA / "taxas.csv")
     for f in sorted(SAIDA.iterdir()):
         print(f"{f.name}: {f.stat().st_size / 1024:.0f} KB")
 
