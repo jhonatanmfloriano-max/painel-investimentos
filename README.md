@@ -17,18 +17,21 @@ Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda todo d
 | `data/universo.csv` | todas as ações negociadas, com código CVM, CNPJ e setor | CVM: cadastro e FCA |
 | `data/precos.parquet` | preços diários de 5 anos, mais o Ibovespa (ticker `IBOV`) | Yahoo Finance |
 | `data/cdi.csv` | CDI diário e índice acumulado | Banco Central, SGS série 12 |
+| `data/metricas.csv` | métricas do MBA por ação, janelas de 5 anos e 1 ano | calculado |
+| `data/correlacao.csv` | correlação dos retornos entre as ações líquidas | calculado |
 
 ## Estrutura
 
 - `scripts/universo.py`: monta a lista de ações
 - `scripts/precos.py`: baixa os preços
 - `scripts/cdi.py`: baixa o CDI
+- `scripts/metricas.py`: calcula as métricas do MBA (ver convenções no topo do arquivo)
 - `scripts/comum.py`: funções compartilhadas
 
 ## Fases do projeto
 
 - [x] Fase 0: repositório, robô diário, lista de ações, preços e CDI
-- [ ] Fase 1: métricas quantitativas do MBA
+- [x] Fase 1: métricas quantitativas do MBA (dados); telas no painel a fazer
 - [ ] Fase 2: fundamentos CVM (ITR e DFP)
 - [ ] Fase 3: notícias
 - [ ] Fase 4: ranking que junta os três pilares

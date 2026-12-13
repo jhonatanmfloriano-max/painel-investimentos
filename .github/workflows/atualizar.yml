@@ -25,6 +25,8 @@ jobs:
         run: python scripts/cdi.py
       - name: Preços e Ibovespa (Yahoo)
         run: python scripts/precos.py
+      - name: Métricas do MBA
+        run: python scripts/metricas.py
       - name: Salvar dados
         run: |
           git config user.name "robo-painel"
