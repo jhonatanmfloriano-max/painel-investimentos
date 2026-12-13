@@ -83,9 +83,10 @@ def nome_busca(nome: str) -> str:
     return re.sub(r"\s+", " ", n).strip().title()
 
 
-MERCADO = re.compile(r"\b(a[çc][õo]es|a[çc][ãa]o|bolsa|ibovespa|b3|lucro|preju[íi]zo|dividend|jcp|resultado|trimestre|receita|ebitda|"
-                     r"ceo|presidente|conselho|diretor|mercado|investidor|recompra|aquisi|fus[ãa]o|rating|d[íi]vida|deb[êe]nture|"
-                     r"bilh|milh|sobe|cai|alta|queda|dispara|despenca|pre[çc]o-alvo|recomenda|valor de mercado|balan[çc]o|guidance)\w{0,4}\b", re.I)
+MERCADO = re.compile(r"\b(a[çc][õo]es|a[çc][ãa]o|bolsa|ibovespa|b3|lucr\w*|preju[íi]zo|dividend\w*|jcp|resultado\w*|trimestr\w*|"
+                     r"receita|ebitda|ceo|presidente|conselho|diretor\w*|mercado|investidor\w*|recompra|aquisi\w*|fus[ãa]o|rating|"
+                     r"d[íi]vida|deb[êe]nture\w*|bilh\w*|milh\w*|sobe|sobem|subiu|cai|caem|caiu|alta|queda|dispara\w*|despenca\w*|"
+                     r"pre[çc]o-alvo|recomenda\w*|valor de mercado|balan[çc]o|guidance)\b", re.I)
 
 
 def relevante(titulo: str, ticker: str, nome: str) -> bool:
