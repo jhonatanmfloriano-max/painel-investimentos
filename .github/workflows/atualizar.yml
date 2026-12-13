@@ -29,7 +29,7 @@ jobs:
         run: python scripts/metricas.py
       - name: Indicadores fundamentalistas
         run: python scripts/fundamentos.py
-      - name: Notícias (CVM e Google Notícias)
+      - name: Notícias (CVM e manchetes)
         run: python scripts/noticias.py
         continue-on-error: true
       - name: Salvar dados
