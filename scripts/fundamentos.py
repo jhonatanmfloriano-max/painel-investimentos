@@ -144,6 +144,26 @@ def precos_atuais() -> tuple[pd.DataFrame, pd.Timestamp]:
     return ult, p["data"].max()
 
 
+def salvar_historico(t: pd.DataFrame):
+    """Indicadores dos últimos 12 meses em cada trimestre, para comparar a empresa com ela mesma no tempo."""
+    h = t.copy()
+    q = lambda a, b: (h[a] / h[b].where(h[b] != 0))
+    h["divida_liquida"] = h["divida_bruta"] - h["caixa"].fillna(0) - h["aplicacoes"].fillna(0)
+    h["margem_bruta"] = q("resultado_bruto_12m", "receita_12m") * 100
+    h["margem_ebitda"] = q("ebitda_12m", "receita_12m") * 100
+    h["margem_liquida"] = q("lucro_controladora_12m", "receita_12m") * 100
+    h["roe"] = (h["lucro_controladora_12m"] / h["pl_medio"].where(h["pl_medio"] > 0)) * 100
+    h["divida_liq_ebitda"] = h["divida_liquida"] / h["ebitda_12m"].where(h["ebitda_12m"] > 0)
+    h["divida_liq_pl"] = h["divida_liquida"] / h["pl"].where(h["pl"] > 0)
+    h["liquidez_corrente"] = q("ativo_circulante", "passivo_circulante")
+    h["fcl_12m"] = h["fco_12m"] + h["capex_12m"].fillna(0)
+    cols = ["cd_cvm", "fim", "receita_12m", "ebitda_12m", "lucro_controladora_12m", "fco_12m", "fcl_12m",
+            "dividendos_pagos_12m", "margem_bruta", "margem_ebitda", "margem_liquida", "roe",
+            "divida_liquida", "divida_liq_ebitda", "divida_liq_pl", "liquidez_corrente", "pl_controladora",
+            "ativo_total"]
+    h[cols].to_parquet(DADOS / "fundamentos_historico.parquet", index=False)
+
+
 def main():
     d = carregar()
     print(f"{d['cd_cvm'].nunique()} empresas, {len(d)} linhas")
@@ -184,6 +204,7 @@ def main():
     t["lucro_12m_ano_ant"] = gb["lucro_controladora_12m"].shift(4)
     t["receita_12m_3a_ant"] = gb["receita_12m"].shift(12)
     t = t[t["receita_12m"].notna() | t["lucro_controladora_12m"].notna()]
+    salvar_historico(t)
     ult = t.sort_values("fim").groupby("cd_cvm").tail(1).set_index("cd_cvm")
 
     universo = pd.read_csv(DADOS / "universo.csv")
