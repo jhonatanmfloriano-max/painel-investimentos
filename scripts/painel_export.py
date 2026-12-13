@@ -53,6 +53,7 @@ def main():
 
     fund = pd.read_csv(DADOS / "fundamentos.csv")
     fund["liquida"] = fund["ticker"].isin(liquidas)
+    fund["cd_cvm"] = fund["cd_cvm"].astype(int)  # mesmo formato de trimestres e noticias
     fund.to_csv(SAIDA / "fundamentos.csv", index=False)
 
     q = pd.read_parquet(DADOS / "fundamentos_trimestral.parquet")
