@@ -1,0 +1,424 @@
+ticker,tipo,segmento_b3,cd_cvm,cnpj,nome,setor
+000000,Units,Nível 2 de Governança Corporativa,22616,30306294000145,BANCO UBS PACTUAL S/A,Bancos
+022055,Ações Ordinárias,Novo Mercado,22055,61189288000189,MARISA LOJAS SA,Comércio (Atacado e Varejo)
+023175,Ações Ordinárias,Básico,23175,08159965000133,COMPANHIA DE AGUAS DO BRASIL - CAB AMBIENTAL,"Saneamento, Serv. Água e Gás"
+25585,Ações Ordinárias,Nível 2 de Governança Corporativa,25585,08902291000115,CSN MINERAÇÃO S.A,Extração Mineral
+713854,Ações Ordinárias,Nível 1 de Governança Corporativa,13854,93828986000173,CIA MARCOPOLO,Emp. Adm. Part. - Sem Setor Principal
+AALR3,Ações Ordinárias,Novo Mercado,24058,42771949000135,ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.,Serviços Médicos
+ABCB4,Ações Preferenciais,Nível 2 de Governança Corporativa,20958,28195667000106,BANCO ABC BRASIL S/A,Bancos
+ABEV3,Ações Ordinárias,Básico,23264,07526557000100,AMBEV S.A,Bebidas e Fumo
+AERI3,Ações Ordinárias,Novo Mercado,25283,12528708000107,AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.,"Máquinas, Equipamentos, Veículos e Peças"
+AESO3,Ações Ordinárias,Básico,26174,00194724000113,AUREN OPERAÇÕES S.A.,Emp. Adm. Part. - Energia Elétrica
+AFLT3,Ações Ordinárias,Básico,22179,10338320000100,AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A,Energia Elétrica
+AGRO3,Ações Ordinárias,Novo Mercado,20036,07628528000159,BRASILAGRO CIA BRAS DE PROP AGRICOLAS,"Agricultura (Açúcar, Álcool e Cana)"
+AGXY3,Ações Ordinárias,Novo Mercado,25658,21240146000184,AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL,Comércio (Atacado e Varejo)
+AHEB3,Ações Ordinárias,Básico,9415,62002886000160,SÃO PAULO TURISMO S. A.,Emp. Adm. Part. - Hospedagem e Turismo
+AHEB5,Ações Preferenciais,Básico,9415,62002886000160,SÃO PAULO TURISMO S. A.,Emp. Adm. Part. - Hospedagem e Turismo
+AHEB6,Ações Preferenciais,Básico,9415,62002886000160,SÃO PAULO TURISMO S. A.,Emp. Adm. Part. - Hospedagem e Turismo
+ALLD3,Ações Ordinárias,Novo Mercado,25330,20247322000147,ALLIED TECNOLOGIA S.A.,Comércio (Atacado e Varejo)
+ALOS3,Ações Ordinárias,Novo Mercado,22357,05878397000132,ALLOS S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+ALPA3,Ações Ordinárias,Nível 1 de Governança Corporativa,10456,61079117000105,ALPARGATAS,Têxtil e Vestuário
+ALPA4,Ações Preferenciais,Nível 1 de Governança Corporativa,10456,61079117000105,ALPARGATAS,Têxtil e Vestuário
+ALPK3,Ações Ordinárias,Novo Mercado,24953,60537263000166,"ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A.",Serviços Transporte e Logística
+ALUP11,Units,Nível 2 de Governança Corporativa,21490,08364948000138,ALUPAR INVESTIMENTO S/A,Emp. Adm. Part. - Energia Elétrica
+AMER3,Ações Ordinárias,Novo Mercado,20990,00776574000156,AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL,Comércio (Atacado e Varejo)
+AMOB3,Ações Ordinárias,Novo Mercado,27707,35654688000108,VAMOS COMÉRCIO DE MÁQUINAS LINHA AMARELA S.A.,Serviços Transporte e Logística
+ANIM3,Ações Ordinárias,Novo Mercado,23248,09288252000132,ANIMA HOLDING S/A,Educação
+APTI3,Ações Ordinárias,Básico,12823,61156931000178,ALIPERTI S.A.,"Emp. Adm. Part. - Agricultura (Açúcar, Álcool e Cana)"
+APTI4,Ações Preferenciais,Básico,12823,61156931000178,ALIPERTI S.A.,"Emp. Adm. Part. - Agricultura (Açúcar, Álcool e Cana)"
+ARML3,Ações Ordinárias,Novo Mercado,26069,00242184000104,"ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",Serviços Transporte e Logística
+ASAI3,Ações Ordinárias,Novo Mercado,25372,06057223000171,SENDAS DISTRIBUIDORA S.A.,Comércio (Atacado e Varejo)
+ATED3,Ações Ordinárias,Básico,27677,23994857000170,ATOM EDUCAÇÃO E EDITORA S.A.,Educação
+AUAU3,Ações Ordinárias,Novo Mercado,27766,53153938000108,UNIÃO PET PARTICIPAÇÕES S.A.,Comércio (Atacado e Varejo)
+AURE3,Ações Ordinárias,Novo Mercado,26620,28594234000123,AUREN ENERGIA S.A,Energia Elétrica
+AVLL3,Ações Ordinárias,Novo Mercado,25275,16811931000100,ALPHAVILLE S.A.,"Construção Civil, Mat. Constr. e Decoração"
+AXIA3,Ações Ordinárias,Novo Mercado,2437,00001180000126,AXIA ENERGIA S.A.,Emp. Adm. Part. - Energia Elétrica
+AXIA7,Ações Preferenciais,Novo Mercado,2437,00001180000126,AXIA ENERGIA S.A.,Emp. Adm. Part. - Energia Elétrica
+AZEV3,Ações Ordinárias,Básico,11975,61351532000168,AZEVEDO & TRAVASSOS,"Construção Civil, Mat. Constr. e Decoração"
+AZEV4,Ações Preferenciais,Básico,11975,61351532000168,AZEVEDO & TRAVASSOS,"Construção Civil, Mat. Constr. e Decoração"
+AZTE3,Ações Ordinárias,Básico,27626,52017473000103,AZEVEDO & TRAVASSOS ENERGIA S.A.,Petróleo e Gás
+AZUL3,Ações Ordinárias,Nível 2 de Governança Corporativa,24112,09305994000129,AZUL S.A.,Emp. Adm. Part. - Serviços Transporte e Logística
+AZZA3,Ações Ordinárias,Novo Mercado,22349,16590234000176,AZZAS 2154 S.A.,Têxtil e Vestuário
+B1003,Ações Ordinárias,Novo Mercado,27634,52270350000171,CIABRASF - CIA. BRASILEIRA DE SERVIÇOS FINANCEIROS S.A.,Intermediação Financeira
+B3SA3,Ações Ordinárias,Novo Mercado,21610,09346601000125,B3,Bolsas de Valores/Mercadorias e Futuros
+BALM3,Ações Ordinárias,Básico,1562,61374161000130,BAUMER,Metalurgia e Siderurgia
+BALM4,Ações Preferenciais,Básico,1562,61374161000130,BAUMER,Metalurgia e Siderurgia
+BAUH3,Ações Ordinárias,Básico,1570,95426862000197,EXCELSIOR,Alimentos
+BAUH4,Ações Preferenciais,Básico,1570,95426862000197,EXCELSIOR,Alimentos
+BAZA3,Ações Ordinárias,Básico,922,04902979000144,BANCO DA AMAZONIA S.A.,Bancos
+BBAS3,Ações Ordinárias,Novo Mercado,1023,00000000000191,BANCO DO BRASIL S.A.,Bancos
+BBDC3,Ações Ordinárias,Nível 1 de Governança Corporativa,906,60746948000112,BANCO BRADESCO S.A.,Bancos
+BBDC4,Ações Preferenciais,Nível 1 de Governança Corporativa,906,60746948000112,BANCO BRADESCO S.A.,Bancos
+BBML3,Ações Ordinárias,Bovespa Mais,24660,01107327000120,BBM LOGÍSTICA S.A.,Serviços Transporte e Logística
+BBSE3,Ações Ordinárias,Novo Mercado,23159,17344597000194,BB SEGURIDADE PARTICIPAÇÕES S.A.,Emp. Adm. Part. - Seguradoras e Corretoras
+BDLL3,Ações Ordinárias,Básico,1520,60851615000153,BARDELLA,"Máquinas, Equipamentos, Veículos e Peças"
+BDLL4,Ações Preferenciais,Básico,1520,60851615000153,BARDELLA,"Máquinas, Equipamentos, Veículos e Peças"
+BEEF3,Ações Ordinárias,Novo Mercado,20931,67620377000114,MINERVA S/A,Alimentos
+BEES3,Ações Ordinárias,Básico,1155,28127603000178,BANESTES S/A,Bancos
+BEES4,Ações Preferenciais,Básico,1155,28127603000178,BANESTES S/A,Bancos
+BETP3,Ações Ordinárias,Básico,17884,02762124000130,BETAPART PARTICIPAÇÕES SA,Emp. Adm. Part. - Crédito Imobiliário
+BGIP3,Ações Ordinárias,Básico,1120,13009717000146,BANESE,Bancos
+BGIP4,Ações Preferenciais,Básico,1120,13009717000146,BANESE,Bancos
+BHIA3,Ações Ordinárias,Novo Mercado,6505,33041260065290,PONTO FRIO,Comércio (Atacado e Varejo)
+BIED3,Ações Ordinárias,Básico,701,45987245000192,BIOMA EDUCAÇÃO S.A.,Emp. Adm. Part. - Educação
+BIOM3,Ações Ordinárias,Nível 2 de Governança Corporativa,19305,04752991000110,BIOMM SA,Farmacêutico e Higiene
+BLAU3,Ações Ordinárias,Novo Mercado,24627,58430828000160,BLAU FARMACÊUTICA S.A.,Farmacêutico e Higiene
+BMEB3,Ações Ordinárias,Básico,1325,17184037000110,BANCO MERCANTIL DO BRASIL S/A,Bancos
+BMEB4,Ações Preferenciais,Básico,1325,17184037000110,BANCO MERCANTIL DO BRASIL S/A,Bancos
+BMGB4,Ações Preferenciais,Nível 1 de Governança Corporativa,24600,61186680000174,BANCO BMG S/A,Bancos
+BMIN3,Ações Ordinárias,Básico,1309,34169557000172,BANCO MERCANTIL DE INVESTIMENTOS SA,Bancos
+BMIN4,Ações Preferenciais,Básico,1309,34169557000172,BANCO MERCANTIL DE INVESTIMENTOS SA,Bancos
+BMKS3,Ações Ordinárias,Básico,1694,56992423000190,MONARK,Brinquedos e Lazer
+BMOB3,Ações Ordinárias,Novo Mercado,25500,09042817000105,BEMOBI MOBILE TECH S.A.,Comunicação e Informática
+BNBR3,Ações Ordinárias,Básico,1228,07237373000120,BANCO DO NORDESTE,Bancos
+BOBR3,Ações Ordinárias,Básico,12190,50564053000103,BOMBRIL S.A. - EM RECUPERAÇÃO JUDICIAL,Farmacêutico e Higiene
+BOBR4,Ações Preferenciais,Básico,12190,50564053000103,BOMBRIL S.A. - EM RECUPERAÇÃO JUDICIAL,Farmacêutico e Higiene
+BPAR3,Ações Ordinárias,Básico,1171,04913711000108,BANPARÁ S.A.,Bancos
+BPHA3,Ações Ordinárias,Novo Mercado,22500,11395624000171,BRASIL PHARMA SA - EM RECUPERAÇÃO JUDICIAL,Farmacêutico e Higiene
+BRAP3,Ações Ordinárias,Nível 1 de Governança Corporativa,18724,03847461000192,BRADESPAR S/A,Emp. Adm. Part. - Extração Mineral
+BRAP4,Ações Preferenciais,Nível 1 de Governança Corporativa,18724,03847461000192,BRADESPAR S/A,Emp. Adm. Part. - Extração Mineral
+BRAV3,Ações Ordinárias,Novo Mercado,25291,12091809000155,BRAVA ENERGIA S.A.,Petróleo e Gás
+BRBI11,Units,Nível 2 de Governança Corporativa,25860,10739356000103,BRBI BR PARTNERS S.A,Emp. Adm. Part. - Bancos
+BRKM3,Ações Ordinárias,Nível 1 de Governança Corporativa,4820,42150391000170,BRASKEM,Petroquímicos e Borracha
+BRKM5,Ações Preferenciais,Nível 1 de Governança Corporativa,4820,42150391000170,BRASKEM,Petroquímicos e Borracha
+BRKM6,Ações Preferenciais,Nível 1 de Governança Corporativa,4820,42150391000170,BRASKEM,Petroquímicos e Borracha
+BRML3,Ações Ordinárias,Novo Mercado,19909,06977745000191,BR MALLS PARTICIPAÇOES S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+BRSR3,Ações Ordinárias,Nível 1 de Governança Corporativa,1210,92702067000196,BANRISUL S/A,Bancos
+BRSR5,Ações Preferenciais,Nível 1 de Governança Corporativa,1210,92702067000196,BANRISUL S/A,Bancos
+BRSR6,Ações Preferenciais,Nível 1 de Governança Corporativa,1210,92702067000196,BANRISUL S/A,Bancos
+CALI3,Ações Ordinárias,Básico,4723,61022042000118,CAL S/A,"Construção Civil, Mat. Constr. e Decoração"
+CAMB3,Ações Ordinárias,Básico,2100,61088894000108,PENALTY,Têxtil e Vestuário
+CAML3,Ações Ordinárias,Novo Mercado,24228,64904295000103,CAMIL ALIMENTOS S/A,Alimentos
+CASH3,Ações Ordinárias,Novo Mercado,25232,14110585000107,MELIUZ S.A.,Comunicação e Informática
+CASN3,Ações Ordinárias,Básico,16861,82508433000117,CASAN,"Saneamento, Serv. Água e Gás"
+CASN4,Ações Preferenciais,Básico,16861,82508433000117,CASAN,"Saneamento, Serv. Água e Gás"
+CBAV3,Ações Ordinárias,Novo Mercado,25984,61409892000173,COMPANHIA BRASILEIRA DE ALUMINIO,Extração Mineral
+CBEE3,Ações Ordinárias,Básico,3050,33050071000158,AMPLA,Energia Elétrica
+CCTY3,Ações Ordinárias,Novo Mercado,27570,52805925000103,BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração"
+CEBR3,Ações Ordinárias,Básico,14451,00070698000111,CEB - COMPANHIA ENERGÉTICA DE BRASÍLIA,Energia Elétrica
+CEBR5,Ações Preferenciais,Básico,14451,00070698000111,CEB - COMPANHIA ENERGÉTICA DE BRASÍLIA,Energia Elétrica
+CEBR6,Ações Preferenciais,Básico,14451,00070698000111,CEB - COMPANHIA ENERGÉTICA DE BRASÍLIA,Energia Elétrica
+CEDO3,Ações Ordinárias,Nível 1 de Governança Corporativa,3077,17245234000100,CIA. DE FIAÇÃO E TECIDOS CEDRO CACHOEIRA,Têxtil e Vestuário
+CEDO4,Ações Preferenciais,Nível 1 de Governança Corporativa,3077,17245234000100,CIA. DE FIAÇÃO E TECIDOS CEDRO CACHOEIRA,Têxtil e Vestuário
+CEEB3,Ações Ordinárias,Básico,14524,15139629000194,COELBA,Energia Elétrica
+CEEB5,Ações Preferenciais,Básico,14524,15139629000194,COELBA,Energia Elétrica
+CEEB6,Ações Preferenciais,Básico,14524,15139629000194,COELBA,Energia Elétrica
+CEED3,Ações Ordinárias,Básico,20648,08467115000100,CEEE-D,Energia Elétrica
+CEED4,Ações Preferenciais,Básico,20648,08467115000100,CEEE-D,Energia Elétrica
+CEGR3,Ações Ordinárias,Básico,16616,33938119000169,CEG,"Saneamento, Serv. Água e Gás"
+CELP3,Ações Ordinárias,Básico,18309,04895728000180,EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.,Energia Elétrica
+CELP5,Ações Preferenciais,Básico,18309,04895728000180,EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.,Energia Elétrica
+CELP6,Ações Preferenciais,Básico,18309,04895728000180,EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.,Energia Elétrica
+CELP7,Ações Preferenciais,Básico,18309,04895728000180,EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.,Energia Elétrica
+CGAS3,Ações Ordinárias,Básico,15636,61856571000117,COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS,"Emp. Adm. Part. - Saneamento, Serv. Água e Gás"
+CGAS5,Ações Preferenciais,Básico,15636,61856571000117,COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS,"Emp. Adm. Part. - Saneamento, Serv. Água e Gás"
+CGRA3,Ações Ordinárias,Básico,4537,92012467000170,GRAZZIOTIN,Comércio (Atacado e Varejo)
+CGRA4,Ações Preferenciais,Básico,4537,92012467000170,GRAZZIOTIN,Comércio (Atacado e Varejo)
+CLSC3,Ações Ordinárias,Nível 2 de Governança Corporativa,2461,83878892000155,CELESC,Energia Elétrica
+CLSC4,Ações Preferenciais,Nível 2 de Governança Corporativa,2461,83878892000155,CELESC,Energia Elétrica
+CMIG3,Ações Ordinárias,Nível 1 de Governança Corporativa,2453,17155730000164,CEMIG,Energia Elétrica
+CMIG4,Ações Preferenciais,Nível 1 de Governança Corporativa,2453,17155730000164,CEMIG,Energia Elétrica
+COCE3,Ações Ordinárias,Básico,14869,07047251000170,CIA ENERG CEARA - COELCE,Energia Elétrica
+COCE5,Ações Preferenciais,Básico,14869,07047251000170,CIA ENERG CEARA - COELCE,Energia Elétrica
+COCE6,Ações Preferenciais,Básico,14869,07047251000170,CIA ENERG CEARA - COELCE,Energia Elétrica
+COGN3,Ações Ordinárias,Novo Mercado,17973,02800026000140,KROTON EDUCACIONAL S.A.,Emp. Adm. Part. - Educação
+CPFE3,Ações Ordinárias,Novo Mercado,18660,02429144000193,CPFL ENERGIA S.A.,Emp. Adm. Part. - Energia Elétrica
+CPLE3,Ações Ordinárias,Novo Mercado,14311,76483817000120,COPEL,Energia Elétrica
+CRDE3,Ações Ordinárias,Básico,20630,07820907000146,CR2 EMPREENDIMENTOS IMOBILIÁRIOS S/A,"Construção Civil, Mat. Constr. e Decoração"
+CRPG3,Ações Ordinárias,Básico,11398,15115504000124,MILLENNIUM INORGANIC CHEMICALS DO BRASIL,Petroquímicos e Borracha
+CRPG5,Ações Preferenciais,Básico,11398,15115504000124,MILLENNIUM INORGANIC CHEMICALS DO BRASIL,Petroquímicos e Borracha
+CRPG6,Ações Preferenciais,Básico,11398,15115504000124,MILLENNIUM INORGANIC CHEMICALS DO BRASIL,Petroquímicos e Borracha
+CRTE3,Ações Ordinárias,Básico,19208,00938574000105,CRT SA,Serviços Transporte e Logística
+CSAN3,Ações Ordinárias,Novo Mercado,19836,50746577000115,COSAN SA INDUSTRIA E COMERCIO,"Agricultura (Açúcar, Álcool e Cana)"
+CSED3,Ações Ordinárias,Novo Mercado,25526,62984091000102,CRUZEIRO DO SUL EDUCACIONAL S.A.,Educação
+CSMG3,Ações Ordinárias,Novo Mercado,19445,17281106000103,COPASA MG,"Saneamento, Serv. Água e Gás"
+CSUD3,Ações Ordinárias,Novo Mercado,20044,01896779000138,CSU DIGITAL S.A.,Emp. Adm. Part. - Sem Setor Principal
+CTAX3,Ações Ordinárias,Básico,19100,04032433000180,CONTAX PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL,Emp. Adm. Part. - Comunicação e Informática
+CTCA3,Ações Ordinárias,Básico,23981,06981381000113,CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A.,"Agricultura (Açúcar, Álcool e Cana)"
+CTKA3,Ações Ordinárias,Básico,4146,82640558000104,KARSTEN,Têxtil e Vestuário
+CTKA4,Ações Preferenciais,Básico,4146,82640558000104,KARSTEN,Têxtil e Vestuário
+CURY3,Ações Ordinárias,Novo Mercado,25100,08797760000183,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração"
+CVCB3,Ações Ordinárias,Novo Mercado,23310,10760260000119,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo
+CXSE3,Ações Ordinárias,Novo Mercado,23795,22543331000100,CAIXA SEGURIDADE PARTICIPAÇÕES S.A.,Emp. Adm. Part. - Seguradoras e Corretoras
+CYRE3,Ações Ordinárias,Novo Mercado,14460,73178600000118,CYRELA BRAZIL REALTY S.A.,"Construção Civil, Mat. Constr. e Decoração"
+CYRE4,Ações Preferenciais,Novo Mercado,14460,73178600000118,CYRELA BRAZIL REALTY S.A.,"Construção Civil, Mat. Constr. e Decoração"
+DASA3,Ações Ordinárias,Novo Mercado,19623,61486650000183,DIAGNOSTICOS DA AMERICA SA,Serviços Médicos
+DESK3,Ações Ordinárias,Novo Mercado,26026,08170849000115,DESKTOP S.A,Telecomunicações
+DEXP3,Ações Ordinárias,Básico,16632,02193750000152,DEXXOS PARTICPAÇÕES S.A.,Emp. Adm. Part. - Sem Setor Principal
+DEXP4,Ações Preferenciais,Básico,16632,02193750000152,DEXXOS PARTICPAÇÕES S.A.,Emp. Adm. Part. - Sem Setor Principal
+DIRR3,Ações Ordinárias,Novo Mercado,21350,16614075000100,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração"
+DMVF3,Ações Ordinárias,Novo Mercado,25046,12108897000150,D1000 VAREJO FARMA PARTICIPAÇÕES S.A.,Comércio (Atacado e Varejo)
+DOHL3,Ações Ordinárias,Básico,5207,84683408000103,DOHLER,Têxtil e Vestuário
+DOHL4,Ações Preferenciais,Básico,5207,84683408000103,DOHLER,Têxtil e Vestuário
+DOTZ3,Ações Ordinárias,Novo Mercado,25836,18174270000184,DOTZ S.A,Comunicação e Informática
+DTCY3,Ações Ordinárias,Básico,18597,03303999000136,DTCOM,Telecomunicações
+DXCO3,Ações Ordinárias,Novo Mercado,21091,97837181000147,DEXCO S.A.,"Construção Civil, Mat. Constr. e Decoração"
+EALT3,Ações Ordinárias,Nível 2 de Governança Corporativa,5380,82643537000134,ELECTRO AÇO ALTONA S/A,Metalurgia e Siderurgia
+EALT4,Ações Preferenciais,Nível 2 de Governança Corporativa,5380,82643537000134,ELECTRO AÇO ALTONA S/A,Metalurgia e Siderurgia
+ECOM3,Ações Ordinárias,Novo Mercado,26077,26345998000150,ECONOMATICA S.A.,Comunicação e Informática
+ECOR3,Ações Ordinárias,Novo Mercado,19453,04149454000180,ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.,Serviços Transporte e Logística
+EGIE3,Ações Ordinárias,Novo Mercado,17329,02474103000119,TRACTEBEL ENERGIA,Energia Elétrica
+EKTR3,Ações Ordinárias,Básico,17485,02328280000197,ELEKTRO REDES S.A.,Energia Elétrica
+EKTR4,Ações Preferenciais,Básico,17485,02328280000197,ELEKTRO REDES S.A.,Energia Elétrica
+EMAE3,Ações Ordinárias,Básico,16993,02302101000142,EMAE,Energia Elétrica
+EMAE4,Ações Preferenciais,Básico,16993,02302101000142,EMAE,Energia Elétrica
+EMBJ3,Ações Ordinárias,Novo Mercado,20087,07689002000189,EMBRAER,"Máquinas, Equipamentos, Veículos e Peças"
+ENEV3,Ações Ordinárias,Novo Mercado,21237,04423567000121,ENEVA SA,Energia Elétrica
+ENGI11,Units,Nível 2 de Governança Corporativa,15253,00864214000106,ENERGISA,Emp. Adm. Part. - Energia Elétrica
+ENGI3,Ações Ordinárias,Nível 2 de Governança Corporativa,15253,00864214000106,ENERGISA,Emp. Adm. Part. - Energia Elétrica
+ENGI4,Ações Preferenciais,Nível 2 de Governança Corporativa,15253,00864214000106,ENERGISA,Emp. Adm. Part. - Energia Elétrica
+ENJU3,Ações Ordinárias,Novo Mercado,25259,16922038000151,ENJOEI S.A.,Comércio (Atacado e Varejo)
+ENMT3,Ações Ordinárias,Básico,14605,03467321000199,ENERGISA MATO GROSSO - DISTRIBUIDORA DE ENERGIA S.A.,Energia Elétrica
+ENMT4,Ações Preferenciais,Básico,14605,03467321000199,ENERGISA MATO GROSSO - DISTRIBUIDORA DE ENERGIA S.A.,Energia Elétrica
+EQTL3,Ações Ordinárias,Novo Mercado,20010,03220438000173,EQUATORIAL S.A.,Energia Elétrica
+ESPA3,Ações Ordinárias,Novo Mercado,25445,26659061000159,MPM CORPÓREOS S.A.,Serviços Médicos
+ESTR4,Ações Preferenciais,Básico,8427,61082004000150,ESTRELA,Brinquedos e Lazer
+ETER3,Ações Ordinárias,Novo Mercado,5762,61092037000181,ETERNIT,"Construção Civil, Mat. Constr. e Decoração"
+EUCA3,Ações Ordinárias,Nível 1 de Governança Corporativa,5770,56643018000166,EUCATEX,"Construção Civil, Mat. Constr. e Decoração"
+EUCA4,Ações Preferenciais,Nível 1 de Governança Corporativa,5770,56643018000166,EUCATEX,"Construção Civil, Mat. Constr. e Decoração"
+EVEN3,Ações Ordinárias,Novo Mercado,20524,43470988000165,EVEN,"Construção Civil, Mat. Constr. e Decoração"
+EZTC3,Ações Ordinárias,Novo Mercado,20770,08312229000173,EZ TEC EMPREEND. E PARTICIPAÇÕES S/A,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+FASA3,Ações Ordinárias,Básico,15423,00359742000108,FASA S.A. - EM RECUPERAÇÃO JUDICIAL,Emp. Adm. Part. - Alimentos
+FESA3,Ações Ordinárias,Nível 1 de Governança Corporativa,3069,15141799000103,FERBASA,Metalurgia e Siderurgia
+FESA4,Ações Preferenciais,Nível 1 de Governança Corporativa,3069,15141799000103,FERBASA,Metalurgia e Siderurgia
+FHER3,Ações Ordinárias,Novo Mercado,20621,22266175000188,FERTILIZANTES HERINGER SA,Petroquímicos e Borracha
+FIGE3,Ações Ordinárias,Básico,6041,01548981000179,INVESTIMENTOS BEMGE,Bancos
+FIGE4,Ações Preferenciais,Básico,6041,01548981000179,INVESTIMENTOS BEMGE,Bancos
+FIQE3,Ações Ordinárias,Novo Mercado,26050,02255187000108,UNIFIQUE TELECOMUNICAÇÕES S.A.,Emp. Adm. Part. - Telecomunicações
+FLRY3,Ações Ordinárias,Novo Mercado,21881,60840055000131,FLEURY SA,Serviços Médicos
+FRAS3,Ações Ordinárias,Nível 1 de Governança Corporativa,6211,88610126000129,FRASLE MOBILITY S.A.,"Máquinas, Equipamentos, Veículos e Peças"
+FRIO3,Ações Ordinárias,Novo Mercado,20613,04821041000108,METALFRIO SOLUTIONS S/A,"Máquinas, Equipamentos, Veículos e Peças"
+GEPA3,Ações Ordinárias,Básico,18368,02998301000181,"DUKE ENERGY INT,GERAÇÃO PARANAPANEMA SA",Energia Elétrica
+GEPA4,Ações Preferenciais,Básico,18368,02998301000181,"DUKE ENERGY INT,GERAÇÃO PARANAPANEMA SA",Energia Elétrica
+GFSA3,Ações Ordinárias,Novo Mercado,16101,01545826000107,GAFISA,"Construção Civil, Mat. Constr. e Decoração"
+GGBR3,Ações Ordinárias,Nível 1 de Governança Corporativa,3980,33611500000119,GERDAU S.A.,Metalurgia e Siderurgia
+GGBR4,Ações Preferenciais,Nível 1 de Governança Corporativa,3980,33611500000119,GERDAU S.A.,Metalurgia e Siderurgia
+GGPS3,Ações Ordinárias,Novo Mercado,25712,09229201000130,GPS PARTICIPAÇÕES E EMPREENDIMENTOS S/A,Emp. Adm. Part. - Sem Setor Principal
+GMAT3,Ações Ordinárias,Novo Mercado,25186,24990777000109,GRUPO MATEUS S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+GOAU3,Ações Ordinárias,Nível 1 de Governança Corporativa,8656,92690783000109,METALÚRGICA GERDAU,Emp. Adm. Part. - Metalurgia e Siderurgia
+GOAU4,Ações Preferenciais,Nível 1 de Governança Corporativa,8656,92690783000109,METALÚRGICA GERDAU,Emp. Adm. Part. - Metalurgia e Siderurgia
+GPAR3,Ações Ordinárias,Básico,21393,08560444000193,CELGPAR,Emp. Adm. Part. - Energia Elétrica
+GRND3,Ações Ordinárias,Novo Mercado,19615,89850341000160,GRENDENE SA,Têxtil e Vestuário
+GSHP3,Ações Ordinárias,Básico,21008,08764621000153,GENERAL SHOPPING BRASIL SA,Comércio (Atacado e Varejo)
+HAPV3,Ações Ordinárias,Novo Mercado,24392,05197443000138,HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.,Serviços Médicos
+HBOR3,Ações Ordinárias,Novo Mercado,20877,49263189000102,HELBOR,"Construção Civil, Mat. Constr. e Decoração"
+HBRE3,Ações Ordinárias,Novo Mercado,25402,14785152000151,HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A.,"Construção Civil, Mat. Constr. e Decoração"
+HBSA3,Ações Ordinárias,Novo Mercado,22675,12648327000153,HIDROVIAS DO BRASIL S.A.,Serviços Transporte e Logística
+HBTS5,Ações Preferenciais,Básico,3298,87762563000103,CIA HABITASUL DE PARTICIPAÇÕES,Emp. Adm. Part. - Crédito Imobiliário
+HETA3,Ações Ordinárias,Básico,6629,92749225000163,HERCULES S/A,Metalurgia e Siderurgia
+HETA4,Ações Preferenciais,Básico,6629,92749225000163,HERCULES S/A,Metalurgia e Siderurgia
+HMOB3,Ações Ordinárias,Básico,25674,40159947000164,HMOBI PARTICIPAÇÕES S.A,Emp. Adm. Part. - Sem Setor Principal
+HOOT4,Ações Preferenciais,Básico,6700,33200049000147,HOTEIS OTHON S.A.,Hospedagem e Turismo
+HYPE3,Ações Ordinárias,Novo Mercado,21431,02932074000191,HYPERA PHARMA S/A,Farmacêutico e Higiene
+IFCM3,Ações Ordinárias,Novo Mercado,25747,38456921000136,INFRACOMMERCE CXAAS S.A.,Comércio (Atacado e Varejo)
+IGTA3,Ações Ordinárias,Nível 1 de Governança Corporativa,20494,51218147000193,IGUATEMI EMPRESA DE SHOPPING CENTERS S/A,Comércio (Atacado e Varejo)
+IGTI11,Units,Nível 1 de Governança Corporativa,8672,60543816000193,IGUATEMI S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+IGTI3,Ações Ordinárias,Nível 1 de Governança Corporativa,8672,60543816000193,IGUATEMI S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+IGTI4,Ações Preferenciais,Nível 1 de Governança Corporativa,8672,60543816000193,IGUATEMI S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+INEP3,Ações Ordinárias,Básico,7595,76627504000106,INEPAR S/A,"Máquinas, Equipamentos, Veículos e Peças"
+INNC3,Ações Ordinárias,Bovespa Mais,24279,09611768000176,INC EMPREENDIMENTOS IMOBILIÁRIOS S.A.,"Construção Civil, Mat. Constr. e Decoração"
+INTB3,Ações Ordinárias,Novo Mercado,25453,82901000000127,INTELBRAS S.A.,Comércio (Atacado e Varejo)
+IRBR3,Ações Ordinárias,Novo Mercado,24180,33376989000191,IRB - BRASIL RESSEGUROS S.A.,Seguradoras e Corretoras
+ISAE3,Ações Ordinárias,Nível 1 de Governança Corporativa,18376,02998611000104,CTEEP,Energia Elétrica
+ISAE4,Ações Preferenciais,Nível 1 de Governança Corporativa,18376,02998611000104,CTEEP,Energia Elétrica
+ITSA3,Ações Ordinárias,Nível 1 de Governança Corporativa,7617,61532644000115,ITAÚSA,Emp. Adm. Part. - Intermediação Financeira
+ITSA4,Ações Preferenciais,Nível 1 de Governança Corporativa,7617,61532644000115,ITAÚSA,Emp. Adm. Part. - Intermediação Financeira
+ITUB3,Ações Ordinárias,Nível 1 de Governança Corporativa,19348,60872504000123,ITAÚ UNIBANCO,Bancos
+ITUB4,Ações Preferenciais,Nível 1 de Governança Corporativa,19348,60872504000123,ITAÚ UNIBANCO,Bancos
+JALL3,Ações Ordinárias,Novo Mercado,25496,02635522000195,JALLES MACHADO S.A,"Agricultura (Açúcar, Álcool e Cana)"
+JFEN3,Ações Ordinárias,Básico,7811,33035536000100,JOÃO FORTES ENGENHARIA S.A.,"Construção Civil, Mat. Constr. e Decoração"
+JHSF3,Ações Ordinárias,Novo Mercado,20605,08294224000165,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+JOPA3,Ações Ordinárias,Básico,13285,87456562000122,JOSAPAR S/A,Emp. Adm. Part. - Alimentos
+JOPA4,Ações Preferenciais,Básico,13285,87456562000122,JOSAPAR S/A,Emp. Adm. Part. - Alimentos
+JSLG3,Ações Ordinárias,Novo Mercado,22020,52548435000179,JSL S.A.,Serviços Transporte e Logística
+KEPL3,Ações Ordinárias,Novo Mercado,7870,91983056000169,KEPLER WEBER SA,Emp. Adm. Part. - Metalurgia e Siderurgia
+KLAS3,Ações Ordinárias,Básico,25798,09146451000106,KALLAS INCORPORAÇÕES E CONSTRUÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração"
+KLBN11,Units,Nível 2 de Governança Corporativa,12653,89637490000145,KLABIN,Papel e Celulose
+LAND3,Ações Ordinárias,Novo Mercado,26000,40337136000106,TS AGRO S.A.,"Agricultura (Açúcar, Álcool e Cana)"
+LAVV3,Ações Ordinárias,Novo Mercado,25062,26462693000128,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A,"Construção Civil, Mat. Constr. e Decoração"
+LEVE3,Ações Ordinárias,Novo Mercado,8575,60476884000187,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças"
+LIGT3,Ações Ordinárias,Novo Mercado,19879,03378521000175,LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL,Emp. Adm. Part. - Energia Elétrica
+LJQQ3,Ações Ordinárias,Novo Mercado,25038,96418264021802,LOJAS QUERO-QUERO S.A.,Comércio (Atacado e Varejo)
+LOGG3,Ações Ordinárias,Novo Mercado,23272,09041168000110,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração"
+LOGN3,Ações Ordinárias,Novo Mercado,20710,42278291000124,LOG-IN LOGISTICA INTERMODAL SA,Serviços Transporte e Logística
+LPSB3,Ações Ordinárias,Novo Mercado,20370,08078847000109,LOPES,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+LREN3,Ações Ordinárias,Novo Mercado,8133,92754738000162,RENNER,Comércio (Atacado e Varejo)
+LUPA3,Ações Ordinárias,Novo Mercado,20060,89463822000112,LUPATECH,"Máquinas, Equipamentos, Veículos e Peças"
+LWSA3,Ações Ordinárias,Novo Mercado,24910,02351877000152,LWSA S/A,Comunicação e Informática
+MATD3,Ações Ordinárias,Novo Mercado,25690,16676520000159,HOSPITAL MATER DEI S.A.,Serviços Médicos
+MDIA3,Ações Ordinárias,Novo Mercado,20338,07206816000115,M DIAS BRANCO SA IND E COM DE ALIMENTOS,Alimentos
+MDNE3,Ações Ordinárias,Novo Mercado,21067,12049631000184,MOURA DUBEUX,"Construção Civil, Mat. Constr. e Decoração"
+MEAL3,Ações Ordinárias,Novo Mercado,23574,17314329000120,INTERNATIONAL MEAL COMAPANY ALIMENTAÇÃO S.A.,Alimentos
+MELK3,Ações Ordinárias,Novo Mercado,25119,12181987000177,MELNICK EVEN DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+MGEL3,Ações Ordinárias,Básico,8397,61065298000102,MANGELS,Emp. Adm. Part. - Metalurgia e Siderurgia
+MGEL4,Ações Preferenciais,Básico,8397,61065298000102,MANGELS,Emp. Adm. Part. - Metalurgia e Siderurgia
+MGLU3,Ações Preferenciais,Novo Mercado,22470,47960950000121,MAGAZINE LUIZA SA,Comércio (Atacado e Varejo)
+MILS3,Ações Ordinárias,Novo Mercado,22012,27093558000115,MILLS ESTRUTURAS E SERVIÇOS DE ENGENHARIA S/A,Serviços Transporte e Logística
+MMAQ3,Ações Ordinárias,Básico,8818,17161241000115,MINASMÁQUINAS S/A,"Máquinas, Equipamentos, Veículos e Peças"
+MMAQ4,Ações Preferenciais,Básico,8818,17161241000115,MINASMÁQUINAS S/A,"Máquinas, Equipamentos, Veículos e Peças"
+MNDL3,Ações Ordinárias,Básico,5312,88610191000154,MUNDIAL,Têxtil e Vestuário
+MNPR3,Ações Ordinárias,Básico,13765,90076886000140,MINUPAR,Emp. Adm. Part. - Alimentos
+MOTV3,Ações Ordinárias,Novo Mercado,18821,02846056000197,MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.,Emp. Adm. Part. - Serviços Transporte e Logística
+MOVI3,Ações Ordinárias,Novo Mercado,23825,21314559000166,MOVIDA PARTICIPAÇÕES S.A.,Serviços Transporte e Logística
+MRVE3,Ações Ordinárias,Novo Mercado,20915,08343492000120,MRV ENGENHARIA,"Construção Civil, Mat. Constr. e Decoração"
+MSPA3,Ações Ordinárias,Básico,3654,60730348000166,MELHORAMENTOS,Papel e Celulose
+MSPA4,Ações Preferenciais,Básico,3654,60730348000166,MELHORAMENTOS,Papel e Celulose
+MTRE3,Ações Ordinárias,Novo Mercado,24902,07882930000165,MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração"
+MTSA3,Ações Ordinárias,Básico,8753,86375425000109,METISA,Metalurgia e Siderurgia
+MTSA4,Ações Preferenciais,Básico,8753,86375425000109,METISA,Metalurgia e Siderurgia
+MULT3,Ações Ordinárias,Nível 2 de Governança Corporativa,20982,07816890000153,MULTIPLAN,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+MWET3,Ações Ordinárias,Básico,11991,84683671000194,WETZEL S.A.,Metalurgia e Siderurgia
+MWET4,Ações Preferenciais,Básico,11991,84683671000194,WETZEL S.A.,Metalurgia e Siderurgia
+MYPK3,Ações Ordinárias,Novo Mercado,11932,61156113000175,IOCHPE-MAXION,"Máquinas, Equipamentos, Veículos e Peças"
+NATU3,Ações Ordinárias,Básico,19550,71673990000177,NATURA COSMETICOS SA,Farmacêutico e Higiene
+NEMO3,Ações Ordinárias,Básico,9067,60651809000105,SUZANO HOLDING S.A.,Emp. Adm. Part. - Papel e Celulose
+NEMO5,Ações Preferenciais,Básico,9067,60651809000105,SUZANO HOLDING S.A.,Emp. Adm. Part. - Papel e Celulose
+NEMO6,Ações Preferenciais,Básico,9067,60651809000105,SUZANO HOLDING S.A.,Emp. Adm. Part. - Papel e Celulose
+NEOE3,Ações Ordinárias,Novo Mercado,15539,01083200000118,NEOENERGIA S.A.,Emp. Adm. Part. - Energia Elétrica
+NEXP3,Ações Ordinárias,Básico,21180,08613550000198,NEXPE PARTICIPAÃiES S.A.,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+NUTR3,Ações Ordinárias,Básico,21334,51128999000190,NUTRIPLANT,"Agricultura (Açúcar, Álcool e Cana)"
+ODER3,Ações Ordinárias,Básico,4693,97191902000194,CONSERVAS ODERICH SA,Alimentos
+ODER4,Ações Preferenciais,Básico,4693,97191902000194,CONSERVAS ODERICH SA,Alimentos
+OFSA3,Ações Ordinárias,Novo Mercado,23507,20258278000170,OUROFINO S.A.,Comércio (Atacado e Varejo)
+OIBR3,Ações Ordinárias,Nível 1 de Governança Corporativa,11312,76535764000143,BRASIL TELECOM S.A.,Telecomunicações
+OIBR4,Ações Preferenciais,Nível 1 de Governança Corporativa,11312,76535764000143,BRASIL TELECOM S.A.,Telecomunicações
+ONCO3,Ações Ordinárias,Novo Mercado,26123,12104241000402,ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.,Serviços Médicos
+OPCT3,Ações Ordinárias,Novo Mercado,25534,09114805000130,OCEANPACT SERVIÇOS MARÍTIMOS S.A.,Petróleo e Gás
+OPGM3,Ações Ordinárias,Básico,17965,02796775000140,GAMA PARTICIPAÇÕES SA,Emp. Adm. Part. - Sem Setor Principal
+OPSE3,Ações Ordinárias,Básico,16586,02062747000108,SUDESTE S.A.,Emp. Adm. Part. - Sem Setor Principal
+OPTS3,Ações Ordinárias,Básico,16438,01957772000189,OPPORTUNITY SUL S.A.,Emp. Adm. Part. - Telecomunicações
+ORVR3,Ações Ordinárias,Novo Mercado,25550,11421994000136,ORIZON VALORIZAÇÃO DE RESÍDUOS S.A.,"Saneamento, Serv. Água e Gás"
+OSXB3,Ações Ordinárias,Novo Mercado,21342,09112685000132,OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL,Emp. Adm. Part. - Sem Setor Principal
+PASS3,Ações Ordinárias,Básico,25127,21389501000181,COMPASS GÁS E ENERGIA S.A.,"Emp. Adm. Part. - Saneamento, Serv. Água e Gás"
+PATI3,Ações Ordinárias,Básico,94,92693019000189,PANATLANTICA,Metalurgia e Siderurgia
+PATI4,Ações Preferenciais,Básico,94,92693019000189,PANATLANTICA,Metalurgia e Siderurgia
+PCAR3,Ações Ordinárias,Novo Mercado,14826,47508411000156,PÃO DE AÇÚCAR,Comércio (Atacado e Varejo)
+PDGR3,Ações Ordinárias,Novo Mercado,20478,02950811000189,PDG REALTY SA EMPREENDIMENTOS E PARTS,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+PDTC3,Ações Ordinárias,Novo Mercado,18414,02365069000144,--,Emp. Adm. Part. - Telecomunicações
+PEAB3,Ações Ordinárias,Básico,18708,01938783000111,CIA. DE PARTICIPAÇÕES ALIANÇA DA BAHIA,Emp. Adm. Part. - Sem Setor Principal
+PEAB4,Ações Preferenciais,Básico,18708,01938783000111,CIA. DE PARTICIPAÇÕES ALIANÇA DA BAHIA,Emp. Adm. Part. - Sem Setor Principal
+PETR3,Ações Ordinárias,Nível 2 de Governança Corporativa,9512,33000167000101,PETROBRAS,Petróleo e Gás
+PETR4,Ações Preferenciais,Nível 2 de Governança Corporativa,9512,33000167000101,PETROBRAS,Petróleo e Gás
+PFRM3,Ações Ordinárias,Novo Mercado,20346,45453214000151,PROFARMA,Comércio (Atacado e Varejo)
+PGMN3,Ações Ordinárias,Novo Mercado,22608,06626253000151,EMPREENDIMENTOS PAGUE MENOS SA,Comércio (Atacado e Varejo)
+PINE3,Ações Ordinárias,Nível 2 de Governança Corporativa,20567,62144175000120,BANCO PINE S/A,Bancos
+PINE4,Ações Preferenciais,Nível 2 de Governança Corporativa,20567,62144175000120,BANCO PINE S/A,Bancos
+PLPL3,Ações Ordinárias,Novo Mercado,25070,24230275000180,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração"
+PMAM3,Ações Ordinárias,Novo Mercado,9393,60398369000479,PARANAPANEMA S.A.,Metalurgia e Siderurgia
+PNVL3,Ações Ordinárias,Novo Mercado,9342,92665611000177,PANVEL FARMÁCIAS,Comércio (Atacado e Varejo)
+POMO3,Ações Ordinárias,Nível 2 de Governança Corporativa,8451,88611835000129,MARCOPOLO,"Máquinas, Equipamentos, Veículos e Peças"
+POMO4,Ações Preferenciais,Nível 2 de Governança Corporativa,8451,88611835000129,MARCOPOLO,"Máquinas, Equipamentos, Veículos e Peças"
+POSI3,Ações Ordinárias,Novo Mercado,20362,81243735000148,POSITIVO INFORMATICA SA,Comunicação e Informática
+PPAR3,Ações Ordinárias,Básico,13447,59789545000171,POLPAR S.A.,Emp. Adm. Part. - Sem Setor Principal
+PRIO3,Ações Ordinárias,Novo Mercado,22187,10629105000168,PETRO RIO S.A.,Petróleo e Gás
+PRNR3,Ações Ordinárias,Novo Mercado,24236,18593815000197,PRINER SERVIÇOS INDUSTRIAIS S.A.,"Construção Civil, Mat. Constr. e Decoração"
+PRPT3,Ações Ordinárias,Básico,18333,02992449000109,PROMPT PARTICIPAÇÕES S/A,Emp. Adm. Part. - Sem Setor Principal
+PSSA3,Ações Ordinárias,Novo Mercado,16659,02149205000169,PORTO SEGURO SA,Seguradoras e Corretoras
+PTBL3,Ações Ordinárias,Novo Mercado,13773,83475913000191,PORTOBELLO S/A,"Construção Civil, Mat. Constr. e Decoração"
+PTCA3,Ações Ordinárias,Básico,24546,08574411000100,PRÁTICA KLIMAQUIP INDÚSTRIA E COMÉRCIO S.A.,"Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças"
+QUAL3,Ações Ordinárias,Novo Mercado,22497,11992680000193,QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A.,Seguradoras e Corretoras
+QUSW3,Ações Ordinárias,Bovespa Mais,23302,35791391000194,QUALITY SOFWARE S.A.,Emp. Adm. Part. - Comunicação e Informática
+QVQP3,Ações Ordinárias,Básico,16284,01851771000155,524 PARTICIPACOES SA,Emp. Adm. Part. - Sem Setor Principal
+RADL3,Ações Ordinárias,Novo Mercado,5258,61585865000151,DROGASIL SA,Comércio (Atacado e Varejo)
+RAIL3,Ações Ordinárias,Novo Mercado,17450,02387241000160,ALL - AMÉRICA LATINA LOGÍSTICA S.A.,Emp. Adm. Part. - Serviços Transporte e Logística
+RANI3,Ações Ordinárias,Novo Mercado,2429,92791243000103,IRANI PAPEL E EMBALAGEM S.A.,Embalagens
+RAPT3,Ações Ordinárias,Nível 1 de Governança Corporativa,14109,89086144000116,RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES,"Máquinas, Equipamentos, Veículos e Peças"
+RAPT4,Ações Preferenciais,Nível 1 de Governança Corporativa,14109,89086144000116,RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES,"Máquinas, Equipamentos, Veículos e Peças"
+RCSL3,Ações Ordinárias,Básico,12572,91333666000117,RECRUSUL,"Máquinas, Equipamentos, Veículos e Peças"
+RCSL4,Ações Preferenciais,Básico,12572,91333666000117,RECRUSUL,"Máquinas, Equipamentos, Veículos e Peças"
+RDOR3,Ações Ordinárias,Novo Mercado,24821,06047087000139,REDE D'OR SÃO LUIZ S.A.,Serviços Médicos
+RECV3,Ações Ordinárias,Novo Mercado,25780,03342704000130,PETRORECÔNCAVO S.A.,Emp. Adm. Part. - Petróleo e Gás
+REDE3,Ações Ordinárias,Básico,3190,61584140000149,REDE ENERGIA PARTICIPAÇÕES S.A.,Energia Elétrica
+RENT3,Ações Ordinárias,Novo Mercado,19739,16670085000155,LOCALIZA RENT A CAR,Serviços Transporte e Logística
+RENT4,Ações Preferenciais,Novo Mercado,19739,16670085000155,LOCALIZA RENT A CAR,Serviços Transporte e Logística
+RIAA3,Ações Ordinárias,Básico,4669,08402943000152,GUARARAPES CONFECÇÕES,Têxtil e Vestuário
+RNEW3,Ações Ordinárias,Nível 2 de Governança Corporativa,21636,08534605000174,RENOVA ENERGIA S/A,Energia Elétrica
+RNEW4,Ações Preferenciais,Nível 2 de Governança Corporativa,21636,08534605000174,RENOVA ENERGIA S/A,Energia Elétrica
+ROMI3,Ações Ordinárias,Novo Mercado,7510,56720428000163,ROMI S.A.,"Máquinas, Equipamentos, Veículos e Peças"
+RPAD3,Ações Ordinárias,Básico,9954,17167396000169,ALFA HOLDINGS,Emp. Adm. Part. - Intermediação Financeira
+RPAD5,Ações Preferenciais,Básico,9954,17167396000169,ALFA HOLDINGS,Emp. Adm. Part. - Intermediação Financeira
+RPAD6,Ações Preferenciais,Básico,9954,17167396000169,ALFA HOLDINGS,Emp. Adm. Part. - Intermediação Financeira
+RSID3,Ações Ordinárias,Novo Mercado,16306,61065751000180,ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL,"Construção Civil, Mat. Constr. e Decoração"
+RSUL3,Ações Ordinárias,Básico,13439,85778074000106,METALURGICA RIOSULENSE S/A,"Máquinas, Equipamentos, Veículos e Peças"
+RSUL4,Ações Preferenciais,Básico,13439,85778074000106,METALURGICA RIOSULENSE S/A,"Máquinas, Equipamentos, Veículos e Peças"
+RVEE3,Ações Ordinárias,Novo Mercado,27650,52841191000118,REVEE S.A.,Emp. Adm. Part. - Brinquedos e Lazer
+SALT3,Ações Ordinárias,Nível 2 de Governança Corporativa,27820,17765891000170,GRUPO SALTA EDUCAÇÃO S.A.,Emp. Adm. Part. - Educação
+SALT4,Ações Preferenciais,Nível 2 de Governança Corporativa,27820,17765891000170,GRUPO SALTA EDUCAÇÃO S.A.,Emp. Adm. Part. - Educação
+SANB11,Units,Básico,20532,90400888000142,BANCO SANTANDER (BRASIL) S.A.,Bancos
+SANB3,Ações Ordinárias,Básico,20532,90400888000142,BANCO SANTANDER (BRASIL) S.A.,Bancos
+SANB4,Ações Preferenciais,Básico,20532,90400888000142,BANCO SANTANDER (BRASIL) S.A.,Bancos
+SAPR11,Units,Nível 2 de Governança Corporativa,18627,76484013000145,SANEPAR,"Saneamento, Serv. Água e Gás"
+SAPR3,Ações Ordinárias,Nível 2 de Governança Corporativa,18627,76484013000145,SANEPAR,"Saneamento, Serv. Água e Gás"
+SAPR4,Ações Preferenciais,Nível 2 de Governança Corporativa,18627,76484013000145,SANEPAR,"Saneamento, Serv. Água e Gás"
+SAUD3,Ações Ordinárias,Novo Mercado,20125,58119199000151,BRADSAÚDE S.A.,Serviços Médicos
+SBFG3,Ações Ordinárias,Novo Mercado,24694,13217485000111,GRUPO SBF S.A.,Comércio (Atacado e Varejo)
+SBSP3,Ações Ordinárias,Novo Mercado,14443,43776517000180,SABESP,"Saneamento, Serv. Água e Gás"
+SCAR3,Ações Ordinárias,Novo Mercado,13781,29780061000109,SÃO CARLOS EMPREEND.E PARTICIPAÇÕES S.A.,Emp. Adm. Part. - Sem Setor Principal
+SEER3,Ações Ordinárias,Novo Mercado,23221,04986320000113,SER EDUCACIONAL S.A.,Educação
+SEQL3,Ações Ordinárias,Novo Mercado,25160,01599101000193,SEQUOIA LOGÍSTICA E TRANSPORTES S.A.,Serviços Transporte e Logística
+SHUL3,Ações Ordinárias,Básico,14664,84693183000168,SCHULZ,Metalurgia e Siderurgia
+SHUL4,Ações Preferenciais,Básico,14664,84693183000168,SCHULZ,Metalurgia e Siderurgia
+SIMH3,Ações Ordinárias,Novo Mercado,25003,07415333000120,SIMPAR S.A.,Serviços Transporte e Logística
+SLCE3,Ações Ordinárias,Novo Mercado,20745,89096457000155,SLC AGRICOLA SA,"Agricultura (Açúcar, Álcool e Cana)"
+SMFT3,Ações Ordinárias,Novo Mercado,24260,07594978000178,SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.,Brinquedos e Lazer
+SMTO3,Ações Ordinárias,Novo Mercado,20516,51466860000156,SÃO MARTINHO SA,"Agricultura (Açúcar, Álcool e Cana)"
+SNSY3,Ações Ordinárias,Básico,12696,14807945000124,SANSUY S.A. INDÚSTRIA DE PLÁSTICOS,Petroquímicos e Borracha
+SNSY5,Ações Preferenciais,Básico,12696,14807945000124,SANSUY S.A. INDÚSTRIA DE PLÁSTICOS,Petroquímicos e Borracha
+SNSY6,Ações Preferenciais,Básico,12696,14807945000124,SANSUY S.A. INDÚSTRIA DE PLÁSTICOS,Petroquímicos e Borracha
+SOJA3,Ações Ordinárias,Novo Mercado,25704,10807374000177,BOA SAFRA SEMENTES S.A.,Alimentos
+SOND3,Ações Ordinárias,Básico,10880,33386210000119,SONDOTECNICA S/A.,"Construção Civil, Mat. Constr. e Decoração"
+SOND5,Ações Preferenciais,Básico,10880,33386210000119,SONDOTECNICA S/A.,"Construção Civil, Mat. Constr. e Decoração"
+SOND6,Ações Preferenciais,Básico,10880,33386210000119,SONDOTECNICA S/A.,"Construção Civil, Mat. Constr. e Decoração"
+SUZB3,Ações Ordinárias,Novo Mercado,13986,16404287000155,SUZANO PAPEL E CELULOSE SA,Papel e Celulose
+SYNE3,Ações Ordinárias,Novo Mercado,21040,08801621000186,SYN PROP & TECH S.A.,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+TAEE11,Units,Nível 2 de Governança Corporativa,20257,07859971000130,TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.,Emp. Adm. Part. - Energia Elétrica
+TAEE3,Ações Ordinárias,Nível 2 de Governança Corporativa,20257,07859971000130,TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.,Emp. Adm. Part. - Energia Elétrica
+TAEE4,Ações Preferenciais,Nível 2 de Governança Corporativa,20257,07859971000130,TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.,Emp. Adm. Part. - Energia Elétrica
+TASA3,Ações Ordinárias,Nível 2 de Governança Corporativa,6173,92781335000102,TAURUS ARMAS S.A.,"Máquinas, Equipamentos, Veículos e Peças"
+TASA4,Ações Preferenciais,Nível 2 de Governança Corporativa,6173,92781335000102,TAURUS ARMAS S.A.,"Máquinas, Equipamentos, Veículos e Peças"
+TCSA3,Ações Ordinárias,Novo Mercado,20435,08065557000112,TECNISA S/A,"Construção Civil, Mat. Constr. e Decoração"
+TECN3,Ações Ordinárias,Novo Mercado,22519,09295063000197,TECHNOS SA,Comércio (Atacado e Varejo)
+TELB3,Ações Ordinárias,Básico,11258,00336701000104,TELEBRAS,Telecomunicações
+TELB4,Ações Preferenciais,Básico,11258,00336701000104,TELEBRAS,Telecomunicações
+TEND3,Ações Ordinárias,Novo Mercado,21148,71476527000135,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração"
+TFCO4,Ações Preferenciais,Nível 2 de Governança Corporativa,25208,59418806000147,TRACK & FIELD CO S.A,Têxtil e Vestuário
+TGMA3,Ações Ordinárias,Novo Mercado,20800,02351144000118,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística
+TIMS3,Ações Ordinárias,Novo Mercado,24929,02421421000111,TIM S.A.,Telecomunicações
+TOKY3,Ações Ordinárias,Novo Mercado,25461,31553627000101,GRUPO TOKY S.A. - EM RECUPERAÇÃO JUDICIAL,Comércio (Atacado e Varejo)
+TOTS3,Ações Ordinárias,Novo Mercado,19992,53113791000122,TOTVS S.A,Comunicação e Informática
+TPIS3,Ações Ordinárias,Novo Mercado,19330,03014553000191,TPI,Emp. Adm. Part. - Serviços Transporte e Logística
+TRIS3,Ações Ordinárias,Novo Mercado,21130,08811643000127,TRISUL,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração"
+TRXR3,Ações Ordinárias,Básico,7544,82982075000180,RENAUXVIEW,Têxtil e Vestuário
+TTEN3,Ações Ordinárias,Novo Mercado,25950,94813102000170,TRÊS TENTOS AGROINDUSTRIAL S.A.,"Agricultura (Açúcar, Álcool e Cana)"
+TUPY3,Ações Ordinárias,Novo Mercado,6343,84683374000149,TUPY,Metalurgia e Siderurgia
+TXRX4,Ações Preferenciais,Básico,7544,82982075000180,RENAUXVIEW,Têxtil e Vestuário
+UCAS3,Ações Ordinárias,Novo Mercado,22780,90441460000148,UNICASA INDÚSTRIA DE MÓVEIS S.A.,"Construção Civil, Mat. Constr. e Decoração"
+UGPA3,Ações Ordinárias,Novo Mercado,18465,33256439000139,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás
+UNIP3,Ações Ordinárias,Básico,11592,33958695000178,UNIPAR CARBOCLORO S.A.,Petroquímicos e Borracha
+UNIP5,Ações Preferenciais,Básico,11592,33958695000178,UNIPAR CARBOCLORO S.A.,Petroquímicos e Borracha
+UNIP6,Ações Preferenciais,Básico,11592,33958695000178,UNIPAR CARBOCLORO S.A.,Petroquímicos e Borracha
+USIM3,Ações Ordinárias,Nível 1 de Governança Corporativa,14320,60894730000105,USIMINAS,Metalurgia e Siderurgia
+USIM5,Ações Preferenciais,Nível 1 de Governança Corporativa,14320,60894730000105,USIMINAS,Metalurgia e Siderurgia
+USIM6,Ações Preferenciais,Nível 1 de Governança Corporativa,14320,60894730000105,USIMINAS,Metalurgia e Siderurgia
+VALE3,Ações Ordinárias,Novo Mercado,4170,33592510000154,VALE,Extração Mineral
+VAMO3,Ações Ordinárias,Novo Mercado,24716,23373000000132,"VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",Serviços Transporte e Logística
+VBBR3,Ações Ordinárias,Novo Mercado,24295,34274233000102,VIBRA ENERGIA S/A,Comércio (Atacado e Varejo)
+VITT3,Ações Ordinárias,Novo Mercado,25763,45365558000109,VITTIA S.A.,"Agricultura (Açúcar, Álcool e Cana)"
+VIVA3,Ações Ordinárias,Novo Mercado,24805,33839910000111,VIVARA PARTICIPAÇÕES S.A.,Comércio (Atacado e Varejo)
+VIVR3,Ações Ordinárias,Novo Mercado,20702,67571414000141,VIVER,"Construção Civil, Mat. Constr. e Decoração"
+VIVT3,Ações Ordinárias,Básico,17671,02558157000162,TELEFÔNICA BRASIL,Telecomunicações
+VLID3,Ações Ordinárias,Novo Mercado,20028,33113309000147,AMERICAN BANKNOTE COMPANY,Comunicação e Informática
+VSPT3,Ações Ordinárias,Básico,15369,00924429000175,FERROVIA CENTRO-ATLÂNTICA S.A.,Serviços Transporte e Logística
+VSPT4,Ações Preferenciais,Básico,15369,00924429000175,FERROVIA CENTRO-ATLÂNTICA S.A.,Serviços Transporte e Logística
+VSTE3,Ações Ordinárias,Novo Mercado,21440,49669856000143,LE LIS BLANC DEUX,Emp. Adm. Part. - Comércio (Atacado e Varejo)
+VTRU3,Ações Ordinárias,Novo Mercado,27057,20512706000140,VITRU EDUCAÇÃO S.A.,Educação
+VULC3,Ações Ordinárias,Novo Mercado,11762,50926955000142,VULCABRAS S/A.,Têxtil e Vestuário
+VVEO3,Ações Ordinárias,Novo Mercado,25682,12420164000157,CM HOSPITALAR S.A,Comércio (Atacado e Varejo)
+WEGE3,Ações Ordinárias,Novo Mercado,5410,84429695000111,WEG SA,"Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças"
+WEST3,Ações Ordinárias,Novo Mercado,25518,14776142000150,WESTWING COMÉRCIO VAREJISTA S.A.,Comércio (Atacado e Varejo)
+WHRL3,Ações Ordinárias,Básico,14346,59105999000186,WHIRLPOOL S.A,"Máquinas, Equipamentos, Veículos e Peças"
+WHRL4,Ações Preferenciais,Básico,14346,59105999000186,WHIRLPOOL S.A,"Máquinas, Equipamentos, Veículos e Peças"
+WIZC3,Ações Ordinárias,Novo Mercado,23590,42278473000103,WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.,Seguradoras e Corretoras
+WLMM3,Ações Ordinárias,Básico,11070,33228024000151,WLM,"Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças"
+WLMM4,Ações Preferenciais,Básico,11070,33228024000151,WLM,"Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças"
+YDUQ3,Ações Ordinárias,Novo Mercado,21016,08807432000110,ESTACIO PARTICIPAÇÕES SA,Emp. Adm. Part. - Educação
