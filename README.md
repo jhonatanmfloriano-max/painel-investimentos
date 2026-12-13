@@ -42,3 +42,9 @@ Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda toda s
 - [ ] Fase 4: ranking que junta os três pilares
 - [ ] Fase 5: carteira contra o CDI
 - [ ] Fase 6: produto para terceiros
+
+## Painel e rotina semanal (atualizado em 13/12/2026)
+
+- `scripts/painel_export.py` gera em `data/painel/` os arquivos que o painel lê (inclui `historico.csv`, com os indicadores dos últimos 12 meses em cada trimestre, `cdi.csv` desde 2000 e `precos_ult.csv`).
+- Todo sábado às 7h43 (Brasília) uma tarefa agendada do Claude escreve os resumos das notícias por IA (`data/resumos.csv`) e copia os arquivos de `data/painel/` para o painel.
+- A carteira pessoal (Fase 5) fica guardada no próprio painel, visível só para o dono; nada dela vai para este repositório.
