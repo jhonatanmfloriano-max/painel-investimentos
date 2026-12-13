@@ -1,0 +1,32 @@
+name: Resumo das notícias por IA (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  resumo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Resumo das notícias por IA
+        run: python scripts/resumo_ia.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Salvar
+        run: |
+          git config user.name "robo-painel"
+          git config user.email "robo-painel@users.noreply.github.com"
+          git add data/resumos.csv
+          git diff --cached --quiet || git commit -m "Resumos por IA $(date +%F)"
+          git pull --rebase
+          git push

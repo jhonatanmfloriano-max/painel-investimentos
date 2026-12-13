@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  models: read      # resumo de notícias por IA (GitHub Models, gratuito)
 
 jobs:
   atualizar:
@@ -32,6 +33,11 @@ jobs:
       - name: Notícias (CVM e manchetes)
         run: python scripts/noticias.py
         continue-on-error: true
+      - name: Resumo das notícias por IA (GitHub Models)
+        run: python scripts/resumo_ia.py
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Salvar dados
         run: |
           git config user.name "robo-painel"
