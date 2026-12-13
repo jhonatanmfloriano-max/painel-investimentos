@@ -56,6 +56,7 @@ def main():
 
     base = pd.concat(partes).rename(columns=COLUNAS)[["ticker", *COLUNAS.values()]]
     base["data"] = pd.to_datetime(base["data"]).dt.tz_localize(None)
+    base = base[base["data"].dt.weekday < 5]  # o Yahoo às vezes devolve uma linha parcial no fim de semana
     base = base.sort_values(["ticker", "data"]).reset_index(drop=True)
     if "IBOV" not in set(base["ticker"]):
         raise RuntimeError("Ibovespa não veio do Yahoo; mantendo a base anterior")

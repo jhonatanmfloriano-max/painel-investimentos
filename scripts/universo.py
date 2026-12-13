@@ -54,7 +54,7 @@ def main():
         "nome": uni["DENOM_COMERC"].fillna(uni["DENOM_SOCIAL"]),
         "setor": uni["SETOR_ATIV"],
     })
-    uni = uni[uni["ticker"].str.fullmatch(r"[A-Z0-9]{4}\d{1,2}")]
+    uni = uni[uni["ticker"].str.fullmatch(r"[A-Z][A-Z0-9]{3}\d{1,2}")]
     uni = uni.drop_duplicates("ticker").sort_values("ticker")
     uni.to_csv(DADOS / "universo.csv", index=False)
     print(f"{len(uni)} tickers de {uni['cnpj'].nunique()} empresas salvos em data/universo.csv")
