@@ -3,7 +3,7 @@
 Fontes:
   - CVM (IPE): fatos relevantes, comunicados ao mercado e avisos aos acionistas,
     que é onde as empresas informam troca de executivos, aquisições, dividendos etc.
-  - Google Notícias (RSS): manchetes gerais citando a empresa.
+  - Google Notícias ou Bing Notícias (RSS): manchetes gerais citando a empresa.
 
 Saída: data/noticias.csv com data, ticker, cd_cvm, fonte, categoria, tema, titulo e link.
 Mantém 12 meses de documentos da CVM e 90 dias de manchetes do Google Notícias.
@@ -79,34 +79,54 @@ def nome_busca(nome: str) -> str:
     """Nome comercial sem sufixos societários, para a busca."""
     n = re.sub(r"\b(S\.?/?A\.?|S/A|CIA\.?|COMPANHIA|PARTICIPA[ÇC][ÕO]ES|HOLDING|EM RECUPERA[ÇC][ÃA]O JUDICIAL)\b", " ", str(nome), flags=re.I)
     n = re.sub(r"[-–].*$", "", n)
+    n = re.sub(r"[^\w\s&]", " ", n)
     return re.sub(r"\s+", " ", n).strip().title()
 
 
-def google(universo: pd.DataFrame) -> pd.DataFrame:
+FONTES_RSS = {
+    "Google Notícias": lambda q: "https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:30d") + "&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "Bing Notícias": lambda q: "https://www.bing.com/news/search?q=" + urllib.parse.quote(q) + "&format=rss&setlang=pt-br&cc=br",
+}
+
+
+def manchetes(universo: pd.DataFrame) -> pd.DataFrame:
+    """Manchetes por empresa. Usa a primeira fonte que responder; uma fonte que falha
+    5 vezes seguidas é deixada de lado nesta execução (o Google às vezes bloqueia servidores)."""
     linhas = []
     limite = datetime.now().astimezone() - timedelta(days=DIAS_GOOGLE)
-    empresas = universo.drop_duplicates("cd_cvm")
-    for _, e in empresas.iterrows():
-        consulta = f'"{nome_busca(e["nome"])}" OR {e["ticker"]} when:30d'
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(consulta)
-               + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
-        try:
-            raiz = ET.fromstring(baixar(url, tentativas=2, timeout=30))
-        except Exception as ex:
-            print(f"  Google Notícias falhou para {e['ticker']}: {ex}")
+    falhas = {f: 0 for f in FONTES_RSS}
+    for _, e in universo.drop_duplicates("cd_cvm").iterrows():
+        consulta = f'"{nome_busca(e["nome"])}" OR {e["ticker"]}'
+        raiz = None
+        for fonte, url in FONTES_RSS.items():
+            if falhas[fonte] >= 5:
+                continue
+            try:
+                raiz = ET.fromstring(baixar(url(consulta), tentativas=1, timeout=20))
+                falhas[fonte] = 0
+                break
+            except Exception as ex:
+                falhas[fonte] += 1
+                print(f"  {fonte} falhou para {e['ticker']}: {str(ex)[:80]}")
+        if raiz is None:
+            if all(v >= 5 for v in falhas.values()):
+                print("Nenhuma fonte de manchetes respondeu; seguindo só com a CVM.")
+                break
             continue
         for item in list(raiz.iter("item"))[:15]:
             try:
                 quando = parsedate_to_datetime(item.findtext("pubDate"))
+                if quando.tzinfo is None:
+                    quando = quando.astimezone()
             except Exception:
                 continue
             if quando < limite:
                 continue
-            fonte = item.findtext("source") or "Google Notícias"
+            origem = item.findtext("source") or fonte
             titulo = (item.findtext("title") or "").rsplit(" - ", 1)[0]
             linhas.append({"data": quando.strftime("%Y-%m-%d"), "ticker": e["ticker"], "cd_cvm": int(e["cd_cvm"]),
-                           "fonte": fonte, "categoria": "Notícia", "titulo": titulo[:300], "link": item.findtext("link")})
-        time.sleep(1)
+                           "fonte": origem, "categoria": "Notícia", "titulo": titulo[:300], "link": item.findtext("link")})
+        time.sleep(1.5)
     return pd.DataFrame(linhas)
 
 
@@ -124,8 +144,8 @@ def main():
     print(f"CVM: {len(cvm)} documentos")
     # Manchetes só das empresas líquidas, para não sobrecarregar o Google Notícias
     emp_liq = universo[universo["ticker"].isin(liquidas)].drop_duplicates("cd_cvm")
-    goo = google(emp_liq)
-    print(f"Google Notícias: {len(goo)} manchetes de {goo['ticker'].nunique() if len(goo) else 0} empresas")
+    goo = manchetes(emp_liq)
+    print(f"Manchetes: {len(goo)} manchetes de {goo['ticker'].nunique() if len(goo) else 0} empresas")
 
     novo = pd.concat([cvm, goo], ignore_index=True)
     if ARQUIVO.exists():
