@@ -1,8 +1,8 @@
-name: Balanços CVM (semanal)
+name: Balanços CVM (mensal)
 
 on:
   schedule:
-    - cron: "0 9 * * 1"   # segunda-feira, 6h de Brasília
+    - cron: "0 9 1 * *"   # dia 1 de cada mês, 6h de Brasília
   workflow_dispatch:
     inputs:
       tudo:

@@ -10,7 +10,7 @@ Depois: registro da carteira e comparação com CDI e Ibovespa.
 
 ## Como os dados se atualizam
 
-Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda todo dia útil às 18h30 de Brasília e grava os resultados na pasta `data/`. Outro robô (`.github/workflows/cvm.yml`) baixa os balanços da CVM toda segunda-feira. Para rodar na hora: aba **Actions** > **Atualização diária** > **Run workflow**.
+Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda toda sexta-feira às 18h30 de Brasília e grava os resultados na pasta `data/`. Outro robô (`.github/workflows/cvm.yml`) baixa os balanços da CVM no dia 1 de cada mês. Para rodar na hora: aba **Actions** > **Atualização semanal** (ou **Balanços CVM**) > **Run workflow**.
 
 | Arquivo | Conteúdo | Fonte |
 |---|---|---|
@@ -19,7 +19,7 @@ Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda todo d
 | `data/cdi.csv` | CDI diário e índice acumulado | Banco Central, SGS série 12 |
 | `data/metricas.csv` | métricas do MBA por ação, janelas de 5 anos e 1 ano | calculado |
 | `data/correlacao.csv` | correlação dos retornos entre as ações líquidas | calculado |
-| `data/cvm/` | ITR e DFP de 2019 em diante (contas até o 4º nível) e quantidade de ações | CVM, robô semanal |
+| `data/cvm/` | ITR e DFP de 2019 em diante (contas até o 4º nível) e quantidade de ações | CVM, robô mensal |
 | `data/fundamentos_trimestral.parquet` | contas padronizadas por empresa e trimestre | calculado |
 | `data/fundamentos.csv` | indicadores do último balanço: rentabilidade, dívida, crescimento, caixa e valuation | calculado |
 
@@ -28,7 +28,7 @@ Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda todo d
 - `scripts/universo.py`: monta a lista de ações
 - `scripts/precos.py`: baixa os preços
 - `scripts/cdi.py`: baixa o CDI
-- `scripts/cvm_baixar.py`: baixa ITR e DFP (robô semanal, `.github/workflows/cvm.yml`)
+- `scripts/cvm_baixar.py`: baixa ITR e DFP (robô mensal, `.github/workflows/cvm.yml`)
 - `scripts/fundamentos.py`: indicadores fundamentalistas (regras no topo do arquivo)
 - `scripts/metricas.py`: calcula as métricas do MBA (ver convenções no topo do arquivo)
 - `scripts/comum.py`: funções compartilhadas

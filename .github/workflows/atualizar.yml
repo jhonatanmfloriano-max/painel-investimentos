@@ -1,8 +1,8 @@
-name: Atualização diária
+name: Atualização semanal
 
 on:
   schedule:
-    - cron: "30 21 * * 1-5"   # 18h30 de Brasília, dias úteis, depois do fechamento da B3
+    - cron: "30 21 * * 5"   # sexta-feira, 18h30 de Brasília, depois do fechamento da B3
   workflow_dispatch:            # permite rodar manualmente pela aba Actions
 
 permissions:
