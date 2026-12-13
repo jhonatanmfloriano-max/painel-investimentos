@@ -26,11 +26,13 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Baixar ITR e DFP
         run: python scripts/cvm_baixar.py ${{ inputs.tudo && '--tudo' || '' }}
+      - name: Indicadores fundamentalistas
+        run: python scripts/fundamentos.py
       - name: Salvar dados
         run: |
           git config user.name "robo-painel"
           git config user.email "robo-painel@users.noreply.github.com"
-          git add data/cvm
+          git add data/cvm data/fundamentos*
           git diff --cached --quiet || git commit -m "Balanços CVM $(date +%F)"
           git pull --rebase
           git push
