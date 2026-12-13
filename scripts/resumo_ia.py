@@ -62,11 +62,14 @@ def pedir(texto: str, token: str) -> dict:
                         raise RuntimeError(f"limite diário atingido ({modelo})")
                     time.sleep(espera)
                     continue
-                r.raise_for_status()
-                conteudo = r.json()["choices"][0]["message"]["content"]
-                return json.loads(conteudo)
+                if r.status_code >= 400:
+                    raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
+                conteudo = r.json()["choices"][0]["message"]["content"] or ""
+                inicio, fim = conteudo.find("{"), conteudo.rfind("}")
+                return json.loads(conteudo[inicio:fim + 1])
             except Exception as e:  # tenta de novo e depois o próximo modelo
                 erro = e
+                print(f"  {modelo}, tentativa {tentativa + 1}: {e}"[:400])
                 time.sleep(5)
     raise RuntimeError(f"falha no GitHub Models: {erro}")
 

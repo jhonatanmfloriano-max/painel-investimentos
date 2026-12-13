@@ -1,6 +1,8 @@
 """Baixa a taxa CDI diária (série 12 do SGS, Banco Central) e monta o índice acumulado.
 
 Saída: data/cdi.csv com data, taxa_dia (% ao dia) e indice (base 1 no início).
+Guarda desde 2000, para comparar com o CDI investimentos antigos (como um imóvel).
+O Banco Central limita cada consulta a 10 anos, por isso a busca é feita em partes.
 Se a API do Banco Central falhar, mantém o arquivo anterior e segue.
 """
 import json
@@ -13,6 +15,7 @@ from comum import DADOS, baixar
 
 SGS = "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial={}&dataFinal={}"
 ARQUIVO = DADOS / "cdi.csv"
+INICIO = date(2000, 1, 1)
 
 
 def buscar(url: str) -> list:
@@ -27,16 +30,23 @@ def buscar(url: str) -> list:
 
 def main():
     fim = date.today()
-    inicio = fim - timedelta(days=365 * 5 + 30)
-    url = SGS.format(inicio.strftime("%d/%m/%Y"), fim.strftime("%d/%m/%Y"))
+    partes, ini = [], INICIO
+    while ini <= fim:
+        ate = min(date(ini.year + 9, 12, 31), fim)
+        partes.append((ini, ate))
+        ini = ate + timedelta(days=1)
     try:
-        df = pd.DataFrame(buscar(url))
+        linhas = []
+        for a, b in partes:
+            linhas += buscar(SGS.format(a.strftime("%d/%m/%Y"), b.strftime("%d/%m/%Y")))
+        df = pd.DataFrame(linhas).drop_duplicates("data")
     except RuntimeError as e:
         if ARQUIVO.exists():
             print(f"AVISO: {e}. Mantendo o CDI anterior.")
             return
         raise
     df["data"] = pd.to_datetime(df["data"], format="%d/%m/%Y")
+    df = df.sort_values("data")
     df["taxa_dia"] = df["valor"].astype(float)
     df["indice"] = (1 + df["taxa_dia"] / 100).cumprod()
     df[["data", "taxa_dia", "indice"]].to_csv(ARQUIVO, index=False)
