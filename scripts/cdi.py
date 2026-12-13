@@ -2,6 +2,7 @@
 
 Saída: data/cdi.csv com data, taxa_dia (% ao dia) e indice (base 1 no início).
 """
+import json
 from datetime import date, timedelta
 
 import pandas as pd
@@ -15,7 +16,7 @@ def main():
     fim = date.today()
     inicio = fim - timedelta(days=365 * 5 + 30)
     url = SGS.format(inicio.strftime("%d/%m/%Y"), fim.strftime("%d/%m/%Y"))
-    df = pd.read_json(baixar(url).decode())
+    df = pd.DataFrame(json.loads(baixar(url)))
     df["data"] = pd.to_datetime(df["data"], format="%d/%m/%Y")
     df["taxa_dia"] = df["valor"].astype(float)
     df["indice"] = (1 + df["taxa_dia"] / 100).cumprod()
