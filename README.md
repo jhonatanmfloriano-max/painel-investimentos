@@ -1,0 +1,36 @@
+# Painel de investimentos
+
+Painel pessoal de análise de ações da B3 com três pilares:
+
+1. **Histórico de preços** (5 anos, diário): retorno, risco e estatísticas do MBA (log-retorno, desvio-padrão, assimetria, curtose, VaR, ECCD, DPPI, beta e R² contra o Ibovespa, Sharpe contra o CDI).
+2. **Fundamentos** (ITR trimestral e DFP anual da CVM): rentabilidade, endividamento, crescimento, caixa e valuation.
+3. **Notícias**: fatos relevantes da CVM e notícias gerais.
+
+Depois: registro da carteira e comparação com CDI e Ibovespa.
+
+## Como os dados se atualizam
+
+Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda todo dia útil às 18h30 de Brasília e grava os resultados na pasta `data/`. Para rodar na hora: aba **Actions** > **Atualização diária** > **Run workflow**.
+
+| Arquivo | Conteúdo | Fonte |
+|---|---|---|
+| `data/universo.csv` | todas as ações negociadas, com código CVM, CNPJ e setor | CVM: cadastro e FCA |
+| `data/precos.parquet` | preços diários de 5 anos, mais o Ibovespa (ticker `IBOV`) | Yahoo Finance |
+| `data/cdi.csv` | CDI diário e índice acumulado | Banco Central, SGS série 12 |
+
+## Estrutura
+
+- `scripts/universo.py`: monta a lista de ações
+- `scripts/precos.py`: baixa os preços
+- `scripts/cdi.py`: baixa o CDI
+- `scripts/comum.py`: funções compartilhadas
+
+## Fases do projeto
+
+- [x] Fase 0: repositório, robô diário, lista de ações, preços e CDI
+- [ ] Fase 1: métricas quantitativas do MBA
+- [ ] Fase 2: fundamentos CVM (ITR e DFP)
+- [ ] Fase 3: notícias
+- [ ] Fase 4: ranking que junta os três pilares
+- [ ] Fase 5: carteira contra o CDI
+- [ ] Fase 6: produto para terceiros
