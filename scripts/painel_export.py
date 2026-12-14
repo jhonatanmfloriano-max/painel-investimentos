@@ -37,10 +37,11 @@ def main():
     metr[[c for c in COLS_METRICAS if c in metr.columns]].to_csv(SAIDA / "metricas.csv", index=False)
     liquidas = set(metr.loc[(metr["janela"] == "5a") & metr["liquida"], "ticker"])
 
-    # semanal: sextas-feiras dos últimos 5 anos, base 100 na primeira sexta de cada série
+    # semanal: sextas-feiras dos últimos 5 anos, base 100 na primeira sexta de cada série.
+    # Vai para todas as ações (não só as líquidas): a carteira usa a variação do preço desde a compra.
     p = pd.read_parquet(DADOS / "precos.parquet", columns=["ticker", "data", "fechamento_ajustado"])
     fim = p["data"].max()
-    p = p[(p["data"] >= fim - pd.DateOffset(years=5)) & p["ticker"].isin(liquidas | {"IBOV"})].dropna()
+    p = p[p["data"] >= fim - pd.DateOffset(years=5)].dropna()
     # último fechamento de cada semana, com a data da sexta-feira (vale também em semana com feriado)
     p["data"] = p["data"] + pd.to_timedelta((4 - p["data"].dt.weekday) % 7, unit="D")
     p = p.sort_values("data").groupby(["ticker", "data"], as_index=False).last()
