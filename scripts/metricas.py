@@ -2,7 +2,7 @@
 
 Entradas: data/precos.parquet, data/cdi.csv, data/universo.csv
 Saídas:
-  data/metricas.csv     uma linha por ação e janela (5a e 1a)
+  data/metricas.csv     uma linha por ação e janela (1 a 5 anos)
   data/correlacao.csv   matriz de correlação dos log-retornos (5 anos, só ações líquidas)
 
 Convenções (iguais às do Excel usado no curso):
@@ -19,7 +19,7 @@ import pandas as pd
 from comum import DADOS
 
 DIAS_ANO = 252
-JANELAS = {"5a": 5, "1a": 1}
+JANELAS = {"5a": 5, "4a": 4, "3a": 3, "2a": 2, "1a": 1}
 LIQUIDEZ_MIN = 1_000_000  # R$ por dia, média dos últimos 3 meses
 MIN_OBS = 120
 
@@ -118,7 +118,9 @@ def main():
     met["presenca_pregoes_1a_pct"] = met["ticker"].map(presenca)
     met["liquida"] = (met["volume_fin_medio_3m"] >= LIQUIDEZ_MIN) & (met["presenca_pregoes_1a_pct"] >= 90)
     met = met.merge(universo[["ticker", "nome", "setor"]], on="ticker", how="left")
-    met["historico_curto"] = (met["janela"] == "5a") & (met["pregoes"] < 3 * DIAS_ANO)
+    # histórico curto: menos de 60% dos pregões da janela (em 5 anos, menos de 3 anos)
+    anos_j = met["janela"].map(JANELAS)
+    met["historico_curto"] = (anos_j >= 2) & (met["pregoes"] < 0.6 * anos_j * DIAS_ANO)
     ordem = ["ticker", "nome", "setor", "janela", "liquida", "historico_curto"]
     met = met[ordem + [c for c in met.columns if c not in ordem]]
     met.round(6).to_csv(DADOS / "metricas.csv", index=False)
