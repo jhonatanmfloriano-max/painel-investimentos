@@ -1,0 +1,36 @@
+name: Levar resumos por IA para o main
+
+# A rotina de sábado do Claude pode publicar os resumos num branch claude/...
+# Este robô copia só os arquivos de resumo desse branch para o main.
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "data/resumos.csv"
+      - "data/saude_resumos.csv"
+      - "data/painel/resumos.csv"
+      - "data/painel/saude_resumos.csv"
+
+permissions:
+  contents: write
+
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Copiar resumos do branch para o main
+        run: |
+          git fetch origin "${GITHUB_SHA}"
+          for f in data/resumos.csv data/saude_resumos.csv data/painel/resumos.csv data/painel/saude_resumos.csv; do
+            git checkout "${GITHUB_SHA}" -- "$f" 2>/dev/null || true
+          done
+          git config user.name "robo-painel"
+          git config user.email "robo-painel@users.noreply.github.com"
+          git add data/resumos.csv data/saude_resumos.csv data/painel/resumos.csv data/painel/saude_resumos.csv 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
+          git commit -m "Resumos por IA (copiados de ${GITHUB_REF_NAME})"
+          for i in 1 2 3 4; do git pull --rebase origin main && git push origin HEAD:main && break; sleep $((i*10)); done
