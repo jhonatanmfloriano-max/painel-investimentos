@@ -66,9 +66,10 @@ def carregar() -> pd.DataFrame:
     d["nivel"] = nivel(d["CD_CONTA"])
     d["conta"] = d["DS_CONTA"].str.strip().str.lower()
     # Consolidado quando existir para a empresa e data
-    tem_con = d[d["AMBITO"] == "con"].groupby(["cd_cvm", "DT_REFER"]).size().rename("n_con")
+    # (algumas empresas, como a TIM, entregam um consolidado zerado: só conta se tiver valores)
+    tem_con = d[(d["AMBITO"] == "con") & (d["VL_CONTA"] != 0)].groupby(["cd_cvm", "DT_REFER"]).size().rename("n_con")
     d = d.join(tem_con, on=["cd_cvm", "DT_REFER"])
-    d = d[(d["AMBITO"] == "con") | d["n_con"].isna()]
+    d = d[(d["AMBITO"] == "con") == d["n_con"].notna()]
     # DFC: método indireto quando existir, senão direto
     tem_mi = d[d["DEMON"] == "DFC_MI"].groupby(["cd_cvm", "DT_REFER"]).size().rename("n_mi")
     d = d.join(tem_mi, on=["cd_cvm", "DT_REFER"])
