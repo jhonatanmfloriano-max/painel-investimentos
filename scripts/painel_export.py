@@ -11,6 +11,7 @@ Saída em data/painel/:
   cdi.csv          índice do CDI desde 2000 (para a carteira)
   precos_ult.csv   último fechamento de cada ação (para a carteira)
   taxas.csv        Selic meta e TR (regra da poupança)
+  variacoes.csv    variação no dia, em 5 pregões e em 21 pregões de cada ação negociada no último pregão
 
 Uma rotina semanal do Claude copia esses arquivos para dentro do painel.
 """
@@ -28,7 +29,36 @@ COLS_METRICAS = [
     "eccd_10", "dppi", "dp_diario_pct", "beta", "t_beta", "r2", "correlacao_ibov", "sharpe_anual",
     "drawdown_max_pct", "volume_fin_medio_3m", "media_diaria_pct", "t_media",
 ]
+PERIODOS = {"dia": 1, "semana": 5, "mes": 21}  # pregões de cada janela das maiores altas e quedas
 COLS_TRIM = ["receita", "ebitda", "lucro_controladora", "fco", "capex"]
+
+
+def variacoes(metr):
+    """Maiores altas e quedas: variação do fechamento ajustado no último pregão, em 5 e em 21 pregões.
+
+    Só entram as ações negociadas no último pregão da base (quem não negociou não tem variação "hoje").
+    """
+    p = pd.read_parquet(DADOS / "precos.parquet", columns=["ticker", "data", "fechamento", "fechamento_ajustado", "volume"])
+    p = p.dropna(subset=["fechamento_ajustado"]).sort_values(["ticker", "data"])
+    fim = p["data"].max()
+    vivos = set(p.loc[p["data"] == fim, "ticker"])
+    p = p[p["ticker"].isin(vivos)]
+    g = p.groupby("ticker")
+    ult = g.tail(1).set_index("ticker")
+    out = pd.DataFrame({"data": ult["data"], "fechamento": ult["fechamento"].round(2),
+                        "volume_fin": (ult["fechamento"] * ult["volume"]).round(0)})
+    for nome, n in PERIODOS.items():
+        base = g.nth(-1 - n).set_index("ticker")
+        out[f"var_{nome}_pct"] = ((ult["fechamento_ajustado"] / base["fechamento_ajustado"] - 1) * 100).round(2)
+        out[f"desde_{nome}"] = base["data"]
+    info = metr[metr["janela"] == "1a"].drop_duplicates("ticker").set_index("ticker")[["nome", "setor", "liquida"]]
+    out = out.join(info, how="left")
+    out["liquida"] = out["liquida"].fillna(False).astype(bool)
+    out.loc["IBOV", "nome"] = "Índice Bovespa"
+    out = out.reset_index().rename(columns={"index": "ticker"})
+    cols = ["ticker", "nome", "setor", "liquida", "data", "fechamento", "volume_fin"]
+    cols += [c for n in PERIODOS for c in (f"var_{n}_pct", f"desde_{n}")]
+    out[cols].sort_values("ticker").to_csv(SAIDA / "variacoes.csv", index=False, date_format="%Y-%m-%d")
 
 
 def main():
@@ -52,6 +82,8 @@ def main():
     p = p.sort_values(["ticker", "data"])
     p["indice"] = (p["fechamento_ajustado"] / p.groupby("ticker")["fechamento_ajustado"].transform("first") * 100).round(2)
     p[["data", "ticker", "indice"]].to_csv(SAIDA / "semanal.csv", index=False, date_format="%Y-%m-%d")
+
+    variacoes(metr)
 
     fund = pd.read_csv(DADOS / "fundamentos.csv")
     fund["liquida"] = fund["ticker"].isin(liquidas)
