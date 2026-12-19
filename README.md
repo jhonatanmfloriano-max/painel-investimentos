@@ -10,7 +10,7 @@ Depois: registro da carteira e comparação com CDI e Ibovespa.
 
 ## Como os dados se atualizam
 
-Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda toda sexta-feira às 18h30 de Brasília e grava os resultados na pasta `data/`. Outro robô (`.github/workflows/cvm.yml`) baixa os balanços da CVM no dia 1 de cada mês. Para rodar na hora: aba **Actions** > **Atualização semanal** (ou **Balanços CVM**) > **Run workflow**.
+Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda de segunda a sexta às 18h30 de Brasília e grava os resultados na pasta `data/`. Outro robô (`.github/workflows/cvm.yml`) baixa os balanços da CVM no dia 1 de cada mês. Para rodar na hora: aba **Actions** > **Atualização diária** (ou **Balanços CVM**) > **Run workflow**.
 
 | Arquivo | Conteúdo | Fonte |
 |---|---|---|
@@ -45,6 +45,6 @@ Um robô (GitHub Actions, arquivo `.github/workflows/atualizar.yml`) roda toda s
 
 ## Painel e rotina semanal (atualizado em 13/12/2026)
 
-- `scripts/painel_export.py` gera em `data/painel/` os arquivos que o painel lê (inclui `historico.csv`, com os indicadores dos últimos 12 meses em cada trimestre, `cdi.csv` desde 2000 e `precos_ult.csv`).
+- `scripts/painel_export.py` gera em `data/painel/` os arquivos que o painel lê (inclui `historico.csv`, com os indicadores dos últimos 12 meses em cada trimestre, `cdi.csv` desde 2000, `precos_ult.csv` e `variacoes.csv`, com a variação de cada ação no dia, em 5 e em 21 pregões, para as maiores altas e quedas do Comparativo geral).
 - Todo sábado às 7h43 (Brasília) uma tarefa agendada do Claude escreve os resumos das notícias por IA (`data/resumos.csv`) e copia os arquivos de `data/painel/` para o painel.
 - A carteira pessoal (Fase 5) fica guardada no próprio painel, visível só para o dono; nada dela vai para este repositório.
